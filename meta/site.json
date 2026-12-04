@@ -2,6 +2,27 @@
  "note": "Site layout for build_fast.py. sections: order = nav/page order; songs whose collection matches a section are added to it (new ones after the listed order). cards: per-song display overrides; new songs can omit them.",
  "sections": [
   {
+   "id": "industrial",
+   "nav": "⚙️ Bunker Club: Industrial Assault",
+   "title": "⚙️ Bunker Club: Industrial Assault",
+   "blurb": "Ten hard-hitting originals built as one DJ set: cold European electro-industrial and EBM driven by distorted four-on-the-floor kicks, gritty sequenced bass, metallic percussion and down-tuned guitar drops, with whispered and snarled vocals, radio voices, sudden stops and big builds into fists-up drops. Seven vocal tracks and three instrumentals, 120–140 BPM. All original lyrics.",
+   "collections": [
+    "industrial"
+   ],
+   "order": [
+    "ia_01_kaltstart",
+    "ia_02_curfew_bells",
+    "ia_03_turbinenhalle",
+    "ia_04_checkpoint_hymn",
+    "ia_05_soft_interrogation",
+    "ia_06_bunker_radio",
+    "ia_07_grit_in_the_gear",
+    "ia_08_static_mass",
+    "ia_09_four_two_zero_nine",
+    "ia_10_zero_hour"
+   ]
+  },
+  {
    "id": "twentytwenties",
    "nav": "📼 2020s Reimagined",
    "title": "📼 2020s Reimagined",

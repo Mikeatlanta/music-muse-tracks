@@ -1,0 +1,193 @@
+{
+  "id": "ia_09",
+  "title": "Four Two Zero Nine",
+  "collection": "industrial",
+  "album": "Bunker Club: Industrial Assault",
+  "track": 9,
+  "slug": "ia_09_four_two_zero_nine",
+  "leadVoice": "Male, screamed through heavy distortion; tender whispered pre-chorus; crowd shouting the numbers. A French whisper in the breakdown.",
+  "model": "V6",
+  "style": "Aggrotech harsh electro, 136 BPM, hard distorted kick, saw bass, metallic percussion, screamed distorted male vocal, crowd chant, glitch stutters, tape stops, mysterious European, unexpected cut-ins, explosive drops",
+  "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+  "instrumental": false,
+  "vocalGender": "m",
+  "styleWeight": 0.65,
+  "weirdnessConstraint": 0.5,
+  "audioWeight": 0.65,
+  "variety": 0,
+  "duration": 225,
+  "customMode": true,
+  "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+  "lyrics": "[Intro: stamp machine, glitch stutter, distorted kick]\n\n[Verse 1: screamed, distorted]\nSorted me by height\nSorted me by weight\nPressed me in a folder\nLabelled me as freight\nInk across the knuckle\nBarcode on the vein\nThey read me like a ticket\nPunched me for the train\n\n[Pre-Chorus: whispered]\nMother called me something\nSoft, before the war\nI keep it in my mouth\nLike a key without a door\n\n[Build: snare roll, riser, crowd]\nFour! Two! Zero!\nFour! Two! Zero!\n\n[sudden stop]\n\n[Drop: crowd chant, fists up]\nFOUR! TWO! ZERO! NINE!\nThat was never mine!\nFOUR! TWO! ZERO! NINE!\nThat was never mine!\n\n[Verse 2: screamed, glitch stutters]\nLine up at the window\nAnswer to the bell\nEvery one a digit\nEvery digit a cell\nBut the man beside me whispers\nWhat his mother said\nAnd down the line it travels\nName by name, ahead\n\n[Breakdown: half-time, whispered in French]\n(Comment tu t'appelles?)\n(whispered: Tell them.)\n\n[Build: snare roll, riser, crowd shouting]\nFour! Two! Zero!\n[tape stop]\n\n[Drop: full slam, crowd chant]\nFOUR! TWO! ZERO! NINE!\nThat was never mine!\nFOUR! TWO! ZERO! NINE!\nThat was never mine!\n\n[Outro: one voice, clean and close]\n(whispered: That was never mine.)",
+  "taskId": "c2178e6f2994b33bf365613f8cebf583",
+  "sunoClipIds": [
+    "2ce0b1b7-f998-4951-96d6-72211a796ac9",
+    "525d964e-9e21-4445-9208-f511f45ab13b"
+  ],
+  "created": "Dec 4, 2026 1:12 PM ET",
+  "createTimeMs": 1796407920521,
+  "takes": [
+    {
+      "take": 1,
+      "clipId": "2ce0b1b7-f998-4951-96d6-72211a796ac9",
+      "durationSec": 224.0,
+      "file": "industrial/ia_09_four_two_zero_nine_1.mp3"
+    },
+    {
+      "take": 2,
+      "clipId": "525d964e-9e21-4445-9208-f511f45ab13b",
+      "durationSec": 224.16,
+      "file": "industrial/ia_09_four_two_zero_nine_2.mp3"
+    }
+  ],
+  "sourceFiles": [
+    "industrial/ia_09_four_two_zero_nine_req.json",
+    "industrial/ia_09_four_two_zero_nine_rec.json"
+  ],
+  "cover": "industrial/covers/ia_09_four_two_zero_nine.jpg",
+  "cleanCover": "industrial/covers/clean/ia_09_four_two_zero_nine.jpg",
+  "producerBrief": "Aggrotech / harsh electro, 136 BPM. Male, screamed through heavy distortion; tender whispered pre-chorus; crowd shouting the numbers. A French whisper in the breakdown.",
+  "workbookAtAGlance": "Four Two Zero Nine\n\nAt a glance\n136 BPM\nVoice: Gritty male",
+  "year": 2026,
+  "qa": {
+    "title": "Four Two Zero Nine",
+    "id": "ia_09",
+    "pick": 2,
+    "takes": [
+      {
+        "take": 1,
+        "verdict": "warn",
+        "reasons": [
+          "peak -0.01 dBFS (1 clipped sample, inaudible)",
+          "lyric check weak: 26% of lines recognised (shouted/distorted vocals)"
+        ],
+        "durationSec": 224.0,
+        "measuredBpm": 136.0,
+        "bpmFactor": 1,
+        "targetBpm": 136,
+        "bpmErrPct": 0.0,
+        "lufs": -12.3,
+        "peakDbfs": -0.01,
+        "clipSamples": 1,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 1.4,
+        "contentEndSec": 223.9,
+        "vocalCoverage": 0.479,
+        "vocalSpanSec": [
+          5.8,
+          222.7
+        ],
+        "vocalF0MedianHz": 313,
+        "lyricLineRecall": 0.265,
+        "lyricUnclearSections": [
+          "Verse 1",
+          "Build",
+          "Verse 2",
+          "Breakdown"
+        ],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 41.5,
+            "dipSec": 41.2,
+            "jumpDb": 9.2
+          },
+          {
+            "atSec": 99.8,
+            "dipSec": 15.5,
+            "jumpDb": 4.8
+          },
+          {
+            "atSec": 159.2,
+            "dipSec": 3.0,
+            "jumpDb": 7.7
+          }
+        ],
+        "dropCount": 3,
+        "lowShare": 0.632,
+        "kickPunch": 0.81,
+        "onsetsPerSec": 5.77,
+        "crestDb": 13.8,
+        "lraDb": 9.5,
+        "vsVerified": {
+          "lufsDelta": -0.1,
+          "lowShareDelta": -0.007,
+          "kickPunchDelta": 0.05,
+          "onsetDelta": 2.38
+        },
+        "beatsVerifiedOn": "4/4 (loudness, low end, kick punch, onset density)"
+      },
+      {
+        "take": 2,
+        "verdict": "pass",
+        "reasons": [],
+        "durationSec": 224.2,
+        "measuredBpm": 136.0,
+        "bpmFactor": 1,
+        "targetBpm": 136,
+        "bpmErrPct": 0.0,
+        "lufs": -12.2,
+        "peakDbfs": -0.46,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 1.3,
+        "contentEndSec": 223.8,
+        "vocalCoverage": 0.595,
+        "vocalSpanSec": [
+          2.8,
+          223.9
+        ],
+        "vocalF0MedianHz": 728,
+        "lyricLineRecall": 0.735,
+        "lyricUnclearSections": [
+          "Breakdown"
+        ],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 41.2,
+            "dipSec": 5.2,
+            "jumpDb": 5.6
+          },
+          {
+            "atSec": 56.2,
+            "dipSec": 3.0,
+            "jumpDb": 5.6
+          },
+          {
+            "atSec": 111.2,
+            "dipSec": 6.0,
+            "jumpDb": 6.1
+          },
+          {
+            "atSec": 173.2,
+            "dipSec": 4.8,
+            "jumpDb": 11.5
+          },
+          {
+            "atSec": 191.8,
+            "dipSec": 3.0,
+            "jumpDb": 5.3
+          }
+        ],
+        "dropCount": 5,
+        "lowShare": 0.615,
+        "kickPunch": 0.7,
+        "onsetsPerSec": 2.79,
+        "crestDb": 13.2,
+        "lraDb": 8.1,
+        "vsVerified": {
+          "lufsDelta": 0.0,
+          "lowShareDelta": -0.024,
+          "kickPunchDelta": -0.06,
+          "onsetDelta": -0.6
+        },
+        "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+      }
+    ]
+  },
+  "cardLine": "Track 09 · Aggrotech / harsh electro · 136 BPM · Gritty male vocal",
+  "genre": "Aggrotech"
+}

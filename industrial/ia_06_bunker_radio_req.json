@@ -1,0 +1,16 @@
+{
+ "model": "V6",
+ "customMode": true,
+ "instrumental": false,
+ "title": "Bunker Radio",
+ "prompt": "[Intro: shortwave static, numbers-station voice in German]\n(Drei. Neun. Null. Sieben.)\n\n[Verse 1: half-spoken, processed male vocal]\nForty feet of concrete\nOne bulb and one chair\nA dial I turn by candle\nTo find you out there\nThey burned the towers\nThey jammed the air\nBut a wire in the dark\nStill knows you're there\n\n[Build: snare roll, riser, filter sweep]\nCan you hear me\nCan you hear me\nCan you hear me\n\n[sudden stop]\n(radio voice: ...Ja.)\n\n[Drop: distorted kick slams in, crowd chant, fists up]\nBUNKER RADIO!\nAre you receiving?\nBUNKER RADIO!\nSomebody's still believing\nTurn it up beneath the stone\nTill the street above us shakes\nBUNKER RADIO!\nStay awake!\n\n[Verse 2: half-time switch, then back]\nSeven means the bridges\nNine means the trains\nZero means tomorrow\nSay it back again\nThey hunt us by our signal\nSo we never sign our name\nEvery voice a stranger\nEvery stranger the same\n\n[Breakdown: half-time, numbers voice in German, bunker reverb]\n(Sieben. Neun. Null.)\n\n[Build: snare roll, riser]\nCan you hear me\nCan you hear me\n[cut-in: distorted riff]\n\n[Drop: full slam, crowd chant]\nBUNKER RADIO!\nAre you receiving?\nBUNKER RADIO!\nSomebody's still believing\nTurn it up beneath the stone\nTill the street above us shakes\nBUNKER RADIO!\nStay awake!\n\n[Outro: static, one voice]\n(radio voice in German: Empfangen.)",
+ "style": "EBM electro-industrial, 128 BPM, distorted kick, gritty sequenced bass, shortwave numbers-station voices, half-time switches, snarled processed male vocal, mysterious European, abrupt stops, anthemic drops",
+ "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+ "vocalGender": "m",
+ "styleWeight": 0.65,
+ "weirdnessConstraint": 0.5,
+ "audioWeight": 0.65,
+ "variety": 0,
+ "duration": 225,
+ "callBackUrl": "https://example.com/cb"
+}

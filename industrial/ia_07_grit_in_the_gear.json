@@ -1,0 +1,170 @@
+{
+  "id": "ia_07",
+  "title": "Grit in the Gear",
+  "collection": "industrial",
+  "album": "Bunker Club: Industrial Assault",
+  "track": 7,
+  "slug": "ia_07_grit_in_the_gear",
+  "leadVoice": "Male. Whispered, sneering verses close to the mic; raw snarled chorus with a gang shouting the title.",
+  "model": "V6",
+  "style": "Industrial metal EBM stomp, 140 BPM swung stomp, down-tuned two-note distorted riff, fuzzed bass, distorted kick, gang shouts, whispered sneering verses, snarled chorus, dry abrasive loud mix, explosive drops",
+  "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+  "instrumental": false,
+  "vocalGender": "m",
+  "styleWeight": 0.65,
+  "weirdnessConstraint": 0.5,
+  "audioWeight": 0.65,
+  "variety": 0,
+  "duration": 225,
+  "customMode": true,
+  "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+  "lyrics": "[Intro: factory whistle, swung stomp, two-note distorted riff]\n\n[Verse 1: whispered, sneering]\nYou built a clock the size of a town\nEvery hand wound up, every hand wound down\nYou fed it Mondays, you fed it men\nHear that cough? Hear it again.\n\n[Build: snare roll, riser, stomp]\nSqueak, scrape, stall\nSqueak, scrape, stall\n\n[sudden stop]\n\n[Drop: full band, snarled, gang shouts, fists up]\nGRIT IN THE GEAR!\nWe're the grind you can hear\nEvery wheel you turn\nTurns a little less each year\nGRIT IN THE GEAR!\n\n[Verse 2: whispered, fuzzed bass under]\nSand in the bearings, a hair in the line\nA wrench left resting where the cogs align\nNobody did it, nobody tried\nNobody's everybody, standing side by side\n\n[Breakdown: stomp only, chanted]\nSqueak, scrape, stall\nSqueak, scrape, stall\n(radio voice in German: Band drei steht still.)\n\n[Build: snare roll, riser]\n[cut-in: distorted riff]\n\n[Drop: loudest, snarled, gang shouts]\nGRIT IN THE GEAR!\nWe're the grind you can hear\nEvery wheel you turn\nTurns a little less each year\nGRIT IN THE GEAR!\n\n[Outro: machine grinds to a halt, one whispered word]\n(whispered: Stopped.)",
+  "taskId": "aa25411df579db8dc791237f360a1513",
+  "sunoClipIds": [
+    "a817469b-15d9-44db-a45e-a9da0f296a24",
+    "80f61884-0df0-4653-a343-b4d9659a5ab2"
+  ],
+  "created": "Dec 4, 2026 1:11 PM ET",
+  "createTimeMs": 1796407914741,
+  "takes": [
+    {
+      "take": 1,
+      "clipId": "a817469b-15d9-44db-a45e-a9da0f296a24",
+      "durationSec": 224.8,
+      "file": "industrial/ia_07_grit_in_the_gear_1.mp3"
+    },
+    {
+      "take": 2,
+      "clipId": "80f61884-0df0-4653-a343-b4d9659a5ab2",
+      "durationSec": 224.4,
+      "file": "industrial/ia_07_grit_in_the_gear_2.mp3"
+    }
+  ],
+  "sourceFiles": [
+    "industrial/ia_07_grit_in_the_gear_req.json",
+    "industrial/ia_07_grit_in_the_gear_rec.json"
+  ],
+  "cover": "industrial/covers/ia_07_grit_in_the_gear.jpg",
+  "cleanCover": "industrial/covers/clean/ia_07_grit_in_the_gear.jpg",
+  "producerBrief": "Industrial metal stomp, 140 BPM. Male. Whispered, sneering verses close to the mic; raw snarled chorus with a gang shouting the title.",
+  "workbookAtAGlance": "Grit in the Gear\n\nAt a glance\n140 BPM\nVoice: Gritty male",
+  "year": 2026,
+  "qa": {
+    "title": "Grit in the Gear",
+    "id": "ia_07",
+    "pick": 2,
+    "takes": [
+      {
+        "take": 1,
+        "verdict": "warn",
+        "reasons": [
+          "lyric check partial: 44% of lines recognised"
+        ],
+        "durationSec": 224.8,
+        "measuredBpm": 143.6,
+        "bpmFactor": 1,
+        "targetBpm": 140,
+        "bpmErrPct": 2.5,
+        "lufs": -12.4,
+        "peakDbfs": -0.78,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 0.3,
+        "contentEndSec": 223.9,
+        "vocalCoverage": 0.59,
+        "vocalSpanSec": [
+          7.2,
+          216.6
+        ],
+        "vocalF0MedianHz": 706,
+        "lyricLineRecall": 0.435,
+        "lyricUnclearSections": [
+          "Drop"
+        ],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 68.2,
+            "dipSec": 68.2,
+            "jumpDb": 6.1
+          },
+          {
+            "atSec": 214.8,
+            "dipSec": 3.0,
+            "jumpDb": 8.6
+          }
+        ],
+        "dropCount": 2,
+        "lowShare": 0.605,
+        "kickPunch": 0.66,
+        "onsetsPerSec": 2.93,
+        "crestDb": 13.1,
+        "lraDb": 8.2,
+        "vsVerified": {
+          "lufsDelta": -0.2,
+          "lowShareDelta": -0.034,
+          "kickPunchDelta": -0.1,
+          "onsetDelta": -0.46
+        },
+        "beatsVerifiedOn": "1/4 (loudness, low end, kick punch, onset density)"
+      },
+      {
+        "take": 2,
+        "verdict": "pass",
+        "reasons": [],
+        "durationSec": 224.4,
+        "measuredBpm": 143.6,
+        "bpmFactor": 1,
+        "targetBpm": 140,
+        "bpmErrPct": 2.5,
+        "lufs": -12.3,
+        "peakDbfs": -0.41,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 1.7,
+        "contentEndSec": 223.7,
+        "vocalCoverage": 0.61,
+        "vocalSpanSec": [
+          13.8,
+          222.5
+        ],
+        "vocalF0MedianHz": 765,
+        "lyricLineRecall": 0.783,
+        "lyricUnclearSections": [
+          "Build",
+          "Breakdown"
+        ],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 96.0,
+            "dipSec": 7.5,
+            "jumpDb": 5.1
+          },
+          {
+            "atSec": 136.8,
+            "dipSec": 13.0,
+            "jumpDb": 5.1
+          }
+        ],
+        "dropCount": 2,
+        "lowShare": 0.65,
+        "kickPunch": 0.79,
+        "onsetsPerSec": 2.81,
+        "crestDb": 13.5,
+        "lraDb": 10.2,
+        "vsVerified": {
+          "lufsDelta": -0.1,
+          "lowShareDelta": 0.011,
+          "kickPunchDelta": 0.03,
+          "onsetDelta": -0.58
+        },
+        "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+      }
+    ]
+  },
+  "cardLine": "Track 07 · Industrial metal stomp · 140 BPM · Gritty male vocal",
+  "genre": "EBM"
+}

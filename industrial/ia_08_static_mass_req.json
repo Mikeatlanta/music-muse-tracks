@@ -1,0 +1,15 @@
+{
+ "model": "V6",
+ "customMode": true,
+ "instrumental": true,
+ "title": "Static Mass",
+ "style": "Industrial techno rhythmic noise instrumental, 135 BPM, overdriven kick, metallic percussion, noise bursts, distorted guitar chugs, cathedral choir samples, mysterious European, abrupt stops, explosive drops, final fade",
+ "negativeTags": "vocals, singing, synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow",
+ "vocalGender": "m",
+ "styleWeight": 0.65,
+ "weirdnessConstraint": 0.5,
+ "audioWeight": 0.65,
+ "variety": 0,
+ "callBackUrl": "https://example.com/cb",
+ "prompt": "[Intro: cathedral reverb choir sample, noise bursts]\n[cut-in: overdriven kick]\n[Build: snare roll, riser, noise sweep]\n[sudden stop]\n[Drop: distorted kick, metallic percussion, guitar chugs]\n[Breakdown: half-time, choir sample, glitch stutters]\n[Build: snare roll, riser]\n[tape stop]\n[Drop: full slam, noise bursts]\n[Outro: choir decays into static]"
+}

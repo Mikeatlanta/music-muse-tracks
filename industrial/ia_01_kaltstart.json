@@ -1,0 +1,168 @@
+{
+  "id": "ia_01",
+  "title": "Kaltstart",
+  "collection": "industrial",
+  "album": "Bunker Club: Industrial Assault",
+  "track": 1,
+  "slug": "ia_01_kaltstart",
+  "leadVoice": "Male, cold and gritty. Half-spoken, processed verses; snarled, gang-shouted chorus; one whispered German word at each stop.",
+  "model": "V6",
+  "style": "EBM industrial club, 124 BPM, pounding distorted four-on-the-floor kick, heavy sequenced bass, chugging guitar, snarled gang-shouted male vocal, mysterious European, explosive drops, loud wall of distortion",
+  "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+  "instrumental": false,
+  "vocalGender": "m",
+  "styleWeight": 0.8,
+  "weirdnessConstraint": 0.5,
+  "audioWeight": 0.65,
+  "variety": 0,
+  "duration": 225,
+  "customMode": true,
+  "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+  "lyrics": "[Intro: bunker reverb, radio static, whispered in German]\n(Alle Maschinen... aufwachen.)\n[sequenced bass enters, distorted kick]\n\n[Verse 1: half-spoken, gritty processed male vocal]\nFrost on the turbine\nBreath on the glass\nSix o'clock siren\nCount us as we pass\nIron in the marrow\nRust in the song\nThey wind us every morning\nWe've been wound too long\n\n[Build: snare roll, riser, filter sweep]\nHands on the lever\nHands on the lever\nHands on the lever\n\n[sudden stop]\n(whispered: Jetzt.)\n\n[Drop: distorted kick slams in, chugging guitar riff, crowd chant]\nKALTSTART!\nTurn the key in the cold\nKALTSTART!\nNothing moves till we're told\nKALTSTART!\nThen we move on our own\n\n[Verse 2: half-spoken, metallic percussion]\nBadge on the collar\nCode on the wrist\nEvery name a number\nEvery number on a list\nThe foreman sleeps in daylight\nThe cameras never blink\nBut a cold engine idles\nAnd a cold man starts to think\n\n[Breakdown: half-time, bass alone, radio voice]\n(radio voice: Line seven, report.)\n(radio voice: Line seven... does not report.)\n\n[Build: snare roll, riser, crowd clapping]\nHands on the lever\nHands on the lever\n[tape stop]\n\n[Drop: full slam, crowd chant, fists up]\nKALTSTART!\nTurn the key in the cold\nKALTSTART!\nNothing moves till we're told\nKALTSTART!\nThen we move on our own\n\n[Outro: engine dies, one whispered word]\n(whispered: Warm.)",
+  "taskId": "d348ab82872b92f5a3c3c2a8d30b4103",
+  "sunoClipIds": [
+    "6436cf94-c1e0-4bbf-82d1-9874158e971e",
+    "5eef1f30-fc0b-4257-a6ff-5b5b45156691"
+  ],
+  "created": "Dec 4, 2026 1:17 PM ET",
+  "createTimeMs": 1796408236736,
+  "takes": [
+    {
+      "take": 1,
+      "clipId": "6436cf94-c1e0-4bbf-82d1-9874158e971e",
+      "durationSec": 224.0,
+      "file": "industrial/ia_01_kaltstart_1.mp3"
+    },
+    {
+      "take": 2,
+      "clipId": "5eef1f30-fc0b-4257-a6ff-5b5b45156691",
+      "durationSec": 224.8,
+      "file": "industrial/ia_01_kaltstart_2.mp3"
+    }
+  ],
+  "sourceFiles": [
+    "industrial/ia_01_kaltstart_req.json",
+    "industrial/ia_01_kaltstart_rec.json"
+  ],
+  "cover": "industrial/covers/ia_01_kaltstart.jpg",
+  "cleanCover": "industrial/covers/clean/ia_01_kaltstart.jpg",
+  "producerBrief": "EBM / electro-industrial, 124 BPM. Male, cold and gritty. Half-spoken, processed verses; snarled, gang-shouted chorus; one whispered German word at each stop.",
+  "workbookAtAGlance": "Kaltstart\n\nAt a glance\n124 BPM\nVoice: Gritty male",
+  "year": 2026,
+  "qa": {
+    "title": "Kaltstart",
+    "id": "ia_01",
+    "pick": 2,
+    "takes": [
+      {
+        "take": 1,
+        "verdict": "warn",
+        "reasons": [
+          "lyric check weak: 33% of lines recognised (shouted/distorted vocals)",
+          "softer than The Verified (-13.1 vs -12.2 LUFS)"
+        ],
+        "durationSec": 224.0,
+        "measuredBpm": 129.2,
+        "bpmFactor": 1,
+        "targetBpm": 124,
+        "bpmErrPct": 4.2,
+        "lufs": -13.1,
+        "peakDbfs": -1.12,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 1.2,
+        "contentEndSec": 223.9,
+        "vocalCoverage": 0.382,
+        "vocalSpanSec": [
+          37.1,
+          210.5
+        ],
+        "vocalF0MedianHz": 353,
+        "lyricLineRecall": 0.333,
+        "lyricUnclearSections": [
+          "Intro",
+          "Drop",
+          "Breakdown"
+        ],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 52.2,
+            "dipSec": 10.8,
+            "jumpDb": 4.8
+          },
+          {
+            "atSec": 96.8,
+            "dipSec": 3.0,
+            "jumpDb": 6.9
+          }
+        ],
+        "dropCount": 2,
+        "lowShare": 0.563,
+        "kickPunch": 0.73,
+        "onsetsPerSec": 4.74,
+        "crestDb": 13.5,
+        "lraDb": 7.9,
+        "vsVerified": {
+          "lufsDelta": -0.9,
+          "lowShareDelta": -0.076,
+          "kickPunchDelta": -0.03,
+          "onsetDelta": 1.35
+        },
+        "beatsVerifiedOn": "1/4 (loudness, low end, kick punch, onset density)"
+      },
+      {
+        "take": 2,
+        "verdict": "pass",
+        "reasons": [],
+        "durationSec": 224.8,
+        "measuredBpm": 129.2,
+        "bpmFactor": 1,
+        "targetBpm": 124,
+        "bpmErrPct": 4.2,
+        "lufs": -11.8,
+        "peakDbfs": -0.15,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 2.0,
+        "contentEndSec": 223.8,
+        "vocalCoverage": 0.475,
+        "vocalSpanSec": [
+          8.7,
+          201.0
+        ],
+        "vocalF0MedianHz": 892,
+        "lyricLineRecall": 0.633,
+        "lyricUnclearSections": [
+          "Intro",
+          "Breakdown"
+        ],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 48.2,
+            "dipSec": 9.8,
+            "jumpDb": 4.9
+          }
+        ],
+        "dropCount": 1,
+        "lowShare": 0.561,
+        "kickPunch": 0.77,
+        "onsetsPerSec": 5.7,
+        "crestDb": 13.1,
+        "lraDb": 8.8,
+        "vsVerified": {
+          "lufsDelta": 0.4,
+          "lowShareDelta": -0.078,
+          "kickPunchDelta": 0.01,
+          "onsetDelta": 2.31
+        },
+        "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+      }
+    ]
+  },
+  "cardLine": "Track 01 · EBM / electro-industrial · 124 BPM · Gritty male vocal",
+  "genre": "EBM"
+}

@@ -1,0 +1,193 @@
+{
+  "id": "ia_02",
+  "title": "Curfew Bells",
+  "collection": "industrial",
+  "album": "Bunker Club: Industrial Assault",
+  "track": 2,
+  "slug": "ia_02_curfew_bells",
+  "leadVoice": "Male, distorted and screamed through grit; whispered pre-chorus; crowd shouting the hook. Opens with a French radio announcement.",
+  "model": "V6",
+  "style": "Aggrotech industrial club, 138 BPM, pounding distorted kick, metal clang percussion, heavy saw bass, screamed distorted male vocal, crowd chants, mysterious European, explosive drops, loud wall of distortion",
+  "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+  "instrumental": false,
+  "vocalGender": "m",
+  "styleWeight": 0.8,
+  "weirdnessConstraint": 0.5,
+  "audioWeight": 0.65,
+  "variety": 0,
+  "duration": 225,
+  "customMode": true,
+  "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+  "lyrics": "[Intro: distant cathedral bell, bunker reverb, radio voice in French]\n(Couvre-feu. Rentrez chez vous.)\n[cut-in: distorted riff]\n\n[Verse 1: snarled, distorted male vocal]\nNine o'clock, the drones fly low\nSearchlights paint the street like snow\nEvery window drawn and still\nEvery door against its will\n\n[Pre-Chorus: whispered]\nThey said count the chimes and hide\nWe counted. Then we came outside.\n\n[Build: snare roll, riser, crowd counting]\nOne bell! Two bell! Three bell! Four!\nOne bell! Two bell! Three bell! Four!\n\n[sudden stop]\n\n[Drop: crowd chant, fists up]\nRing the curfew bells!\nWe don't go home!\nRing the curfew bells!\nThe night's our own!\nLet them count the chimes\nWe'll count the crowd\nRing the curfew bells\nRing 'em loud!\n\n[Verse 2: screamed, metallic percussion]\nKitchen pans and fire doors\nHammers on the factory floors\nEvery railing, every pipe\nStrikes the hour, strikes it right\n\n[Pre-Chorus: whispered]\nThey built the tower to own the time\nWe climbed the tower. The rope is mine.\n\n[Breakdown: half-time, bells only, bunker reverb]\n(whispered in French: Encore.)\n\n[Build: snare roll, riser, crowd counting]\nOne bell! Two bell! Three bell! Four!\n[tape stop]\n\n[Drop: crowd chant, fists up]\nRing the curfew bells!\nWe don't go home!\nRing the curfew bells!\nThe night's our own!\nLet them count the chimes\nWe'll count the crowd\nRing the curfew bells\nRing 'em loud!\n\n[Outro: one last bell, hard cut to silence]",
+  "taskId": "77c487a087970aa8b01af56b081106e6",
+  "sunoClipIds": [
+    "2119d64f-f695-4934-90ec-3e94fb62f7b1",
+    "9d79ca61-8163-49d2-90ca-8ef2b66a32b3"
+  ],
+  "created": "Dec 4, 2026 1:17 PM ET",
+  "createTimeMs": 1796408232603,
+  "takes": [
+    {
+      "take": 1,
+      "clipId": "2119d64f-f695-4934-90ec-3e94fb62f7b1",
+      "durationSec": 224.8,
+      "file": "industrial/ia_02_curfew_bells_1.mp3"
+    },
+    {
+      "take": 2,
+      "clipId": "9d79ca61-8163-49d2-90ca-8ef2b66a32b3",
+      "durationSec": 224.8,
+      "file": "industrial/ia_02_curfew_bells_2.mp3"
+    }
+  ],
+  "sourceFiles": [
+    "industrial/ia_02_curfew_bells_req.json",
+    "industrial/ia_02_curfew_bells_rec.json"
+  ],
+  "cover": "industrial/covers/ia_02_curfew_bells.jpg",
+  "cleanCover": "industrial/covers/clean/ia_02_curfew_bells.jpg",
+  "producerBrief": "Aggrotech, 138 BPM. Male, distorted and screamed through grit; whispered pre-chorus; crowd shouting the hook. Opens with a French radio announcement.",
+  "workbookAtAGlance": "Curfew Bells\n\nAt a glance\n138 BPM\nVoice: Gritty male",
+  "year": 2026,
+  "qa": {
+    "title": "Curfew Bells",
+    "id": "ia_02",
+    "pick": 2,
+    "takes": [
+      {
+        "take": 1,
+        "verdict": "warn",
+        "reasons": [
+          "lyric check partial: 58% of lines recognised"
+        ],
+        "durationSec": 224.8,
+        "measuredBpm": 136.0,
+        "bpmFactor": 1,
+        "targetBpm": 138,
+        "bpmErrPct": 1.4,
+        "lufs": -12.3,
+        "peakDbfs": -0.03,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 1.1,
+        "contentEndSec": 224.7,
+        "vocalCoverage": 0.639,
+        "vocalSpanSec": [
+          3.6,
+          212.3
+        ],
+        "vocalF0MedianHz": 783,
+        "lyricLineRecall": 0.576,
+        "lyricUnclearSections": [
+          "Intro",
+          "Verse 1",
+          "Pre-Chorus",
+          "Breakdown"
+        ],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 48.0,
+            "dipSec": 12.5,
+            "jumpDb": 5.4
+          },
+          {
+            "atSec": 92.8,
+            "dipSec": 33.5,
+            "jumpDb": 6.7
+          },
+          {
+            "atSec": 108.0,
+            "dipSec": 3.0,
+            "jumpDb": 5.4
+          },
+          {
+            "atSec": 176.8,
+            "dipSec": 3.0,
+            "jumpDb": 8.2
+          }
+        ],
+        "dropCount": 4,
+        "lowShare": 0.593,
+        "kickPunch": 0.7,
+        "onsetsPerSec": 4.39,
+        "crestDb": 13.4,
+        "lraDb": 8.3,
+        "vsVerified": {
+          "lufsDelta": -0.1,
+          "lowShareDelta": -0.046,
+          "kickPunchDelta": -0.06,
+          "onsetDelta": 1.0
+        },
+        "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+      },
+      {
+        "take": 2,
+        "verdict": "pass",
+        "reasons": [],
+        "durationSec": 224.8,
+        "measuredBpm": 136.0,
+        "bpmFactor": 1,
+        "targetBpm": 138,
+        "bpmErrPct": 1.4,
+        "lufs": -12.4,
+        "peakDbfs": -0.15,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 1.6,
+        "contentEndSec": 224.7,
+        "vocalCoverage": 0.606,
+        "vocalSpanSec": [
+          1.8,
+          222.9
+        ],
+        "vocalF0MedianHz": 417,
+        "lyricLineRecall": 0.606,
+        "lyricUnclearSections": [
+          "Intro",
+          "Breakdown"
+        ],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 44.2,
+            "dipSec": 43.8,
+            "jumpDb": 4.9
+          },
+          {
+            "atSec": 92.5,
+            "dipSec": 3.0,
+            "jumpDb": 4.6
+          },
+          {
+            "atSec": 164.8,
+            "dipSec": 3.0,
+            "jumpDb": 4.8
+          },
+          {
+            "atSec": 181.5,
+            "dipSec": 3.0,
+            "jumpDb": 5.0
+          }
+        ],
+        "dropCount": 4,
+        "lowShare": 0.578,
+        "kickPunch": 0.8,
+        "onsetsPerSec": 3.93,
+        "crestDb": 13.8,
+        "lraDb": 8.4,
+        "vsVerified": {
+          "lufsDelta": -0.2,
+          "lowShareDelta": -0.061,
+          "kickPunchDelta": 0.04,
+          "onsetDelta": 0.54
+        },
+        "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+      }
+    ]
+  },
+  "cardLine": "Track 02 · Aggrotech · 138 BPM · Gritty male vocal",
+  "genre": "Aggrotech"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "ia_10",
+  "title": "Zero Hour",
+  "collection": "industrial",
+  "album": "Bunker Club: Industrial Assault",
+  "track": 10,
+  "slug": "ia_10_zero_hour",
+  "leadVoice": "Instrumental. A whispered German countdown sample before the main drop.",
+  "model": "V6",
+  "style": "EBM industrial techno instrumental, 126 BPM, distorted four-on-the-floor kick, gritty sequenced bass, metallic hits, guitar drop, whispered German countdown, mysterious European, abrupt stops, euphoric build-ups",
+  "negativeTags": "vocals, singing, synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow",
+  "instrumental": true,
+  "vocalGender": "m",
+  "styleWeight": 0.65,
+  "weirdnessConstraint": 0.5,
+  "audioWeight": 0.65,
+  "variety": 0,
+  "duration": 225,
+  "customMode": true,
+  "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+  "lyrics": "[Intro: ticking clock, bunker reverb, sequenced bass]\n[Build: snare roll, riser, whispered German countdown]\n[sudden stop]\n[Drop: distorted four-on-the-floor kick, guitar drop, metallic hits]\n[Breakdown: bass alone, radio voices]\n[Build: snare roll, riser, filter sweep]\n[tape stop]\n[Drop: full slam, euphoric peak]\n[Outro: clock stops]",
+  "taskId": "81e57f688a8d857e206473246325e6b6",
+  "sunoClipIds": [
+    "2708b3d2-f531-4a3f-881a-cc4a49391d24",
+    "fbcc9129-31b2-4dbd-9fb3-c2a6ae0c981f"
+  ],
+  "created": "Dec 4, 2026 1:12 PM ET",
+  "createTimeMs": 1796407925919,
+  "takes": [
+    {
+      "take": 1,
+      "clipId": "2708b3d2-f531-4a3f-881a-cc4a49391d24",
+      "durationSec": 224.44,
+      "file": "industrial/ia_10_zero_hour_1.mp3"
+    },
+    {
+      "take": 2,
+      "clipId": "fbcc9129-31b2-4dbd-9fb3-c2a6ae0c981f",
+      "durationSec": 224.76,
+      "file": "industrial/ia_10_zero_hour_2.mp3"
+    }
+  ],
+  "sourceFiles": [
+    "industrial/ia_10_zero_hour_req.json",
+    "industrial/ia_10_zero_hour_rec.json"
+  ],
+  "cover": "industrial/covers/ia_10_zero_hour.jpg",
+  "cleanCover": "industrial/covers/clean/ia_10_zero_hour.jpg",
+  "producerBrief": "EBM / industrial techno (instrumental), 126 BPM. Instrumental. A whispered German countdown sample before the main drop.",
+  "workbookAtAGlance": "Zero Hour\n\nAt a glance\n126 BPM\nVoice: Instrumental",
+  "year": 2026,
+  "qa": {
+    "title": "Zero Hour",
+    "id": "ia_10",
+    "pick": 2,
+    "takes": [
+      {
+        "take": 1,
+        "verdict": "warn",
+        "reasons": [
+          "no clear dip-then-slam drop found in the energy curve",
+          "softer than The Verified (-12.9 vs -12.2 LUFS)"
+        ],
+        "durationSec": 224.5,
+        "measuredBpm": 129.2,
+        "bpmFactor": 1,
+        "targetBpm": 126,
+        "bpmErrPct": 2.5,
+        "lufs": -12.9,
+        "peakDbfs": -1.81,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 1.2,
+        "contentEndSec": 223.5,
+        "vocalCoverage": 0.024,
+        "vocalSpanSec": [
+          59.2,
+          162.7
+        ],
+        "vocalF0MedianHz": 260,
+        "lyricLineRecall": 0.0,
+        "lyricUnclearSections": [],
+        "requestedVoice": "m",
+        "drops": [],
+        "dropCount": 0,
+        "lowShare": 0.502,
+        "kickPunch": 0.76,
+        "onsetsPerSec": 7.01,
+        "crestDb": 13.0,
+        "lraDb": 8.2,
+        "vsVerified": {
+          "lufsDelta": -0.7,
+          "lowShareDelta": -0.137,
+          "kickPunchDelta": 0.0,
+          "onsetDelta": 3.62
+        },
+        "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+      },
+      {
+        "take": 2,
+        "verdict": "pass",
+        "reasons": [],
+        "durationSec": 224.8,
+        "measuredBpm": 129.2,
+        "bpmFactor": 1,
+        "targetBpm": 126,
+        "bpmErrPct": 2.5,
+        "lufs": -11.3,
+        "peakDbfs": -0.23,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 0.8,
+        "contentEndSec": 224.3,
+        "vocalCoverage": 0.013,
+        "vocalSpanSec": [
+          155.7,
+          168.1
+        ],
+        "vocalF0MedianHz": 0,
+        "lyricLineRecall": 0.0,
+        "lyricUnclearSections": [],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 110.5,
+            "dipSec": 6.0,
+            "jumpDb": 5.2
+          }
+        ],
+        "dropCount": 1,
+        "lowShare": 0.628,
+        "kickPunch": 0.79,
+        "onsetsPerSec": 6.96,
+        "crestDb": 12.6,
+        "lraDb": 7.7,
+        "vsVerified": {
+          "lufsDelta": 0.9,
+          "lowShareDelta": -0.011,
+          "kickPunchDelta": 0.03,
+          "onsetDelta": 3.57
+        },
+        "beatsVerifiedOn": "4/4 (loudness, low end, kick punch, onset density)"
+      }
+    ]
+  },
+  "cardLine": "Track 10 · EBM / industrial techno (instrumental) · 126 BPM · Instrumental",
+  "genre": "EBM"
+}

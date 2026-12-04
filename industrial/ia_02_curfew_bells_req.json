@@ -1,0 +1,16 @@
+{
+ "model": "V6",
+ "customMode": true,
+ "instrumental": false,
+ "title": "Curfew Bells",
+ "prompt": "[Intro: distant cathedral bell, bunker reverb, radio voice in French]\n(Couvre-feu. Rentrez chez vous.)\n[cut-in: distorted riff]\n\n[Verse 1: snarled, distorted male vocal]\nNine o'clock, the drones fly low\nSearchlights paint the street like snow\nEvery window drawn and still\nEvery door against its will\n\n[Pre-Chorus: whispered]\nThey said count the chimes and hide\nWe counted. Then we came outside.\n\n[Build: snare roll, riser, crowd counting]\nOne bell! Two bell! Three bell! Four!\nOne bell! Two bell! Three bell! Four!\n\n[sudden stop]\n\n[Drop: crowd chant, fists up]\nRing the curfew bells!\nWe don't go home!\nRing the curfew bells!\nThe night's our own!\nLet them count the chimes\nWe'll count the crowd\nRing the curfew bells\nRing 'em loud!\n\n[Verse 2: screamed, metallic percussion]\nKitchen pans and fire doors\nHammers on the factory floors\nEvery railing, every pipe\nStrikes the hour, strikes it right\n\n[Pre-Chorus: whispered]\nThey built the tower to own the time\nWe climbed the tower. The rope is mine.\n\n[Breakdown: half-time, bells only, bunker reverb]\n(whispered in French: Encore.)\n\n[Build: snare roll, riser, crowd counting]\nOne bell! Two bell! Three bell! Four!\n[tape stop]\n\n[Drop: crowd chant, fists up]\nRing the curfew bells!\nWe don't go home!\nRing the curfew bells!\nThe night's our own!\nLet them count the chimes\nWe'll count the crowd\nRing the curfew bells\nRing 'em loud!\n\n[Outro: one last bell, hard cut to silence]",
+ "style": "Aggrotech industrial club, 138 BPM, pounding distorted kick, metal clang percussion, heavy saw bass, screamed distorted male vocal, crowd chants, mysterious European, explosive drops, loud wall of distortion",
+ "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+ "vocalGender": "m",
+ "styleWeight": 0.8,
+ "weirdnessConstraint": 0.5,
+ "audioWeight": 0.65,
+ "variety": 0,
+ "duration": 225,
+ "callBackUrl": "https://example.com/cb"
+}

@@ -1,0 +1,16 @@
+{
+ "model": "V6",
+ "customMode": true,
+ "instrumental": false,
+ "title": "Soft Interrogation",
+ "prompt": "[Intro: chair scrape, squelching bass, whispered in French]\n(Asseyez-vous.)\n\n[Verse 1: whispered, close, slinky groove]\nCoffee's warm, the lamp is low\nNobody's in a hurry, no\nTell me where you were in June\nTell me who you whistled to\n\n[Chorus: distorted, snarled, gang voices]\nJust a few questions\nSoft as a glove\nJust a few questions\nFor the ones that we love\nAnswer and you're free to go\n(Free to go where?)\nThat's for us to know\n\n[Verse 2: whispered, bass squelch]\nYour neighbour sends his best regards\nYour daughter draws such lovely cards\nWe kept a few, we hope that's fine\nWe keep a little of everyone's time\n\n[Build: snare roll, riser, tension]\nWhere were you, where were you\nWhere were you, where were you\n[tape stop]\n[silence]\n(whispered: ...Thank you.)\n\n[Drop: cut-in: distorted riff, full kick, gang voices]\nJust a few questions\nSoft as a glove\nJust a few questions\nFor the ones that we love\nAnswer and you're free to go\n(Free to go where?)\nThat's for us to know\n\n[Outro: lamp clicks off]\n(whispered in French: Merci.)",
+ "style": "Dark electro funk-industrial, 120 BPM, slinky swung groove, heavy squelching distorted bass, hard kick, whispered verses, snarled distorted chorus, mysterious European, sudden cut-ins, dry loud abrasive mix",
+ "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+ "vocalGender": "m",
+ "styleWeight": 0.65,
+ "weirdnessConstraint": 0.5,
+ "audioWeight": 0.65,
+ "variety": 0,
+ "duration": 225,
+ "callBackUrl": "https://example.com/cb"
+}

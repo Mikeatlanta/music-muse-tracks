@@ -1,0 +1,1244 @@
+{
+ "method": "Per take: duration/ending (RMS envelope); unplanned silence = <-45 dBFS for >2 s (short planned stops are logged, not flagged); sample peak + clipped samples; integrated LUFS (pyloudnorm); tempo (librosa); vocal stem via demucs htdemucs; lyrics via faster-whisper small.en (shouted/distorted vocals lower recall, so it is a warning only); build/drop = an energy dip >=2 s at least 4 dB under the song's loud level followed within 1.5 s by a >=4.5 dB jump; energy vs The Verified take 2 (its site QA pick): loudness, 30-120 Hz low-end share, low-band onset punch, onset density.",
+ "benchmark": {
+  "title": "The Verified (take 2)",
+  "lufs": -12.2,
+  "lowShare": 0.639,
+  "kickPunch": 0.76,
+  "onsetsPerSec": 3.39
+ },
+ "lufsMedian": -12.3,
+ "songs": {
+  "ia_01_kaltstart": {
+   "title": "Kaltstart",
+   "id": "ia_01",
+   "pick": 2,
+   "takes": [
+    {
+     "take": 1,
+     "verdict": "warn",
+     "reasons": [
+      "lyric check weak: 33% of lines recognised (shouted/distorted vocals)",
+      "softer than The Verified (-13.1 vs -12.2 LUFS)"
+     ],
+     "durationSec": 224.0,
+     "measuredBpm": 129.2,
+     "bpmFactor": 1,
+     "targetBpm": 124,
+     "bpmErrPct": 4.2,
+     "lufs": -13.1,
+     "peakDbfs": -1.12,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 1.2,
+     "contentEndSec": 223.9,
+     "vocalCoverage": 0.382,
+     "vocalSpanSec": [
+      37.1,
+      210.5
+     ],
+     "vocalF0MedianHz": 353,
+     "lyricLineRecall": 0.333,
+     "lyricUnclearSections": [
+      "Intro",
+      "Drop",
+      "Breakdown"
+     ],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 52.2,
+       "dipSec": 10.8,
+       "jumpDb": 4.8
+      },
+      {
+       "atSec": 96.8,
+       "dipSec": 3.0,
+       "jumpDb": 6.9
+      }
+     ],
+     "dropCount": 2,
+     "lowShare": 0.563,
+     "kickPunch": 0.73,
+     "onsetsPerSec": 4.74,
+     "crestDb": 13.5,
+     "lraDb": 7.9,
+     "vsVerified": {
+      "lufsDelta": -0.9,
+      "lowShareDelta": -0.076,
+      "kickPunchDelta": -0.03,
+      "onsetDelta": 1.35
+     },
+     "beatsVerifiedOn": "1/4 (loudness, low end, kick punch, onset density)"
+    },
+    {
+     "take": 2,
+     "verdict": "pass",
+     "reasons": [],
+     "durationSec": 224.8,
+     "measuredBpm": 129.2,
+     "bpmFactor": 1,
+     "targetBpm": 124,
+     "bpmErrPct": 4.2,
+     "lufs": -11.8,
+     "peakDbfs": -0.15,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 2.0,
+     "contentEndSec": 223.8,
+     "vocalCoverage": 0.475,
+     "vocalSpanSec": [
+      8.7,
+      201.0
+     ],
+     "vocalF0MedianHz": 892,
+     "lyricLineRecall": 0.633,
+     "lyricUnclearSections": [
+      "Intro",
+      "Breakdown"
+     ],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 48.2,
+       "dipSec": 9.8,
+       "jumpDb": 4.9
+      }
+     ],
+     "dropCount": 1,
+     "lowShare": 0.561,
+     "kickPunch": 0.77,
+     "onsetsPerSec": 5.7,
+     "crestDb": 13.1,
+     "lraDb": 8.8,
+     "vsVerified": {
+      "lufsDelta": 0.4,
+      "lowShareDelta": -0.078,
+      "kickPunchDelta": 0.01,
+      "onsetDelta": 2.31
+     },
+     "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+    }
+   ]
+  },
+  "ia_02_curfew_bells": {
+   "title": "Curfew Bells",
+   "id": "ia_02",
+   "pick": 2,
+   "takes": [
+    {
+     "take": 1,
+     "verdict": "warn",
+     "reasons": [
+      "lyric check partial: 58% of lines recognised"
+     ],
+     "durationSec": 224.8,
+     "measuredBpm": 136.0,
+     "bpmFactor": 1,
+     "targetBpm": 138,
+     "bpmErrPct": 1.4,
+     "lufs": -12.3,
+     "peakDbfs": -0.03,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 1.1,
+     "contentEndSec": 224.7,
+     "vocalCoverage": 0.639,
+     "vocalSpanSec": [
+      3.6,
+      212.3
+     ],
+     "vocalF0MedianHz": 783,
+     "lyricLineRecall": 0.576,
+     "lyricUnclearSections": [
+      "Intro",
+      "Verse 1",
+      "Pre-Chorus",
+      "Breakdown"
+     ],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 48.0,
+       "dipSec": 12.5,
+       "jumpDb": 5.4
+      },
+      {
+       "atSec": 92.8,
+       "dipSec": 33.5,
+       "jumpDb": 6.7
+      },
+      {
+       "atSec": 108.0,
+       "dipSec": 3.0,
+       "jumpDb": 5.4
+      },
+      {
+       "atSec": 176.8,
+       "dipSec": 3.0,
+       "jumpDb": 8.2
+      }
+     ],
+     "dropCount": 4,
+     "lowShare": 0.593,
+     "kickPunch": 0.7,
+     "onsetsPerSec": 4.39,
+     "crestDb": 13.4,
+     "lraDb": 8.3,
+     "vsVerified": {
+      "lufsDelta": -0.1,
+      "lowShareDelta": -0.046,
+      "kickPunchDelta": -0.06,
+      "onsetDelta": 1.0
+     },
+     "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+    },
+    {
+     "take": 2,
+     "verdict": "pass",
+     "reasons": [],
+     "durationSec": 224.8,
+     "measuredBpm": 136.0,
+     "bpmFactor": 1,
+     "targetBpm": 138,
+     "bpmErrPct": 1.4,
+     "lufs": -12.4,
+     "peakDbfs": -0.15,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 1.6,
+     "contentEndSec": 224.7,
+     "vocalCoverage": 0.606,
+     "vocalSpanSec": [
+      1.8,
+      222.9
+     ],
+     "vocalF0MedianHz": 417,
+     "lyricLineRecall": 0.606,
+     "lyricUnclearSections": [
+      "Intro",
+      "Breakdown"
+     ],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 44.2,
+       "dipSec": 43.8,
+       "jumpDb": 4.9
+      },
+      {
+       "atSec": 92.5,
+       "dipSec": 3.0,
+       "jumpDb": 4.6
+      },
+      {
+       "atSec": 164.8,
+       "dipSec": 3.0,
+       "jumpDb": 4.8
+      },
+      {
+       "atSec": 181.5,
+       "dipSec": 3.0,
+       "jumpDb": 5.0
+      }
+     ],
+     "dropCount": 4,
+     "lowShare": 0.578,
+     "kickPunch": 0.8,
+     "onsetsPerSec": 3.93,
+     "crestDb": 13.8,
+     "lraDb": 8.4,
+     "vsVerified": {
+      "lufsDelta": -0.2,
+      "lowShareDelta": -0.061,
+      "kickPunchDelta": 0.04,
+      "onsetDelta": 0.54
+     },
+     "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+    }
+   ]
+  },
+  "ia_03_turbinenhalle": {
+   "title": "Turbinenhalle",
+   "id": "ia_03",
+   "pick": 2,
+   "takes": [
+    {
+     "take": 1,
+     "verdict": "pass",
+     "reasons": [],
+     "durationSec": 224.0,
+     "measuredBpm": 136.0,
+     "bpmFactor": 1,
+     "targetBpm": 130,
+     "bpmErrPct": 4.6,
+     "lufs": -11.9,
+     "peakDbfs": -1.72,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 2.1,
+     "contentEndSec": 222.6,
+     "vocalCoverage": 0.026,
+     "vocalSpanSec": [
+      7.7,
+      196.8
+     ],
+     "vocalF0MedianHz": 439,
+     "lyricLineRecall": 0.0,
+     "lyricUnclearSections": [],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 146.2,
+       "dipSec": 3.0,
+       "jumpDb": 4.9
+      }
+     ],
+     "dropCount": 1,
+     "lowShare": 0.526,
+     "kickPunch": 0.69,
+     "onsetsPerSec": 6.67,
+     "crestDb": 12.5,
+     "lraDb": 10.1,
+     "vsVerified": {
+      "lufsDelta": 0.3,
+      "lowShareDelta": -0.113,
+      "kickPunchDelta": -0.07,
+      "onsetDelta": 3.28
+     },
+     "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+    },
+    {
+     "take": 2,
+     "verdict": "pass",
+     "reasons": [],
+     "durationSec": 224.8,
+     "measuredBpm": 136.0,
+     "bpmFactor": 1,
+     "targetBpm": 130,
+     "bpmErrPct": 4.6,
+     "lufs": -11.6,
+     "peakDbfs": -0.75,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 1.2,
+     "contentEndSec": 224.6,
+     "vocalCoverage": 0.047,
+     "vocalSpanSec": [
+      8.0,
+      176.7
+     ],
+     "vocalF0MedianHz": 697,
+     "lyricLineRecall": 0.0,
+     "lyricUnclearSections": [],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 39.5,
+       "dipSec": 33.2,
+       "jumpDb": 5.3
+      }
+     ],
+     "dropCount": 1,
+     "lowShare": 0.573,
+     "kickPunch": 0.76,
+     "onsetsPerSec": 6.41,
+     "crestDb": 12.4,
+     "lraDb": 7.4,
+     "vsVerified": {
+      "lufsDelta": 0.6,
+      "lowShareDelta": -0.066,
+      "kickPunchDelta": 0.0,
+      "onsetDelta": 3.02
+     },
+     "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+    }
+   ]
+  },
+  "ia_04_checkpoint_hymn": {
+   "title": "Checkpoint Hymn",
+   "id": "ia_04",
+   "pick": 2,
+   "takes": [
+    {
+     "take": 1,
+     "verdict": "warn",
+     "reasons": [
+      "lyric check partial: 52% of lines recognised"
+     ],
+     "durationSec": 224.8,
+     "measuredBpm": 136.0,
+     "bpmFactor": 1,
+     "targetBpm": 132,
+     "bpmErrPct": 3.0,
+     "lufs": -12.1,
+     "peakDbfs": -1.17,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 0.3,
+     "contentEndSec": 224.1,
+     "vocalCoverage": 0.52,
+     "vocalSpanSec": [
+      11.8,
+      209.7
+     ],
+     "vocalF0MedianHz": 797,
+     "lyricLineRecall": 0.52,
+     "lyricUnclearSections": [
+      "Pre-Chorus",
+      "Breakdown"
+     ],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 122.0,
+       "dipSec": 3.0,
+       "jumpDb": 10.3
+      },
+      {
+       "atSec": 156.0,
+       "dipSec": 4.8,
+       "jumpDb": 4.6
+      }
+     ],
+     "dropCount": 2,
+     "lowShare": 0.593,
+     "kickPunch": 0.72,
+     "onsetsPerSec": 4.08,
+     "crestDb": 12.9,
+     "lraDb": 7.8,
+     "vsVerified": {
+      "lufsDelta": 0.1,
+      "lowShareDelta": -0.046,
+      "kickPunchDelta": -0.04,
+      "onsetDelta": 0.69
+     },
+     "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+    },
+    {
+     "take": 2,
+     "verdict": "pass",
+     "reasons": [],
+     "durationSec": 224.7,
+     "measuredBpm": 136.0,
+     "bpmFactor": 1,
+     "targetBpm": 132,
+     "bpmErrPct": 3.0,
+     "lufs": -12.3,
+     "peakDbfs": -0.26,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 2.0,
+     "contentEndSec": 224.6,
+     "vocalCoverage": 0.554,
+     "vocalSpanSec": [
+      10.9,
+      224.1
+     ],
+     "vocalF0MedianHz": 869,
+     "lyricLineRecall": 0.8,
+     "lyricUnclearSections": [
+      "Breakdown"
+     ],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 89.0,
+       "dipSec": 20.8,
+       "jumpDb": 4.6
+      },
+      {
+       "atSec": 149.8,
+       "dipSec": 3.0,
+       "jumpDb": 12.1
+      },
+      {
+       "atSec": 191.8,
+       "dipSec": 3.0,
+       "jumpDb": 5.1
+      }
+     ],
+     "dropCount": 3,
+     "lowShare": 0.588,
+     "kickPunch": 0.8,
+     "onsetsPerSec": 4.23,
+     "crestDb": 14.1,
+     "lraDb": 9.1,
+     "vsVerified": {
+      "lufsDelta": -0.1,
+      "lowShareDelta": -0.051,
+      "kickPunchDelta": 0.04,
+      "onsetDelta": 0.84
+     },
+     "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+    }
+   ]
+  },
+  "ia_05_soft_interrogation": {
+   "title": "Soft Interrogation",
+   "id": "ia_05",
+   "pick": 1,
+   "takes": [
+    {
+     "take": 1,
+     "verdict": "pass",
+     "reasons": [],
+     "durationSec": 225.0,
+     "measuredBpm": 117.5,
+     "bpmFactor": 1,
+     "targetBpm": 120,
+     "bpmErrPct": 2.1,
+     "lufs": -12.3,
+     "peakDbfs": -0.95,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [
+      {
+       "atSec": 132.5,
+       "lenSec": 0.5
+      }
+     ],
+     "endFadeSec": 0.5,
+     "contentEndSec": 224.6,
+     "vocalCoverage": 0.408,
+     "vocalSpanSec": [
+      17.5,
+      224.4
+     ],
+     "vocalF0MedianHz": 420,
+     "lyricLineRecall": 0.654,
+     "lyricUnclearSections": [
+      "Build",
+      "silence",
+      "Outro"
+     ],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 90.5,
+       "dipSec": 3.0,
+       "jumpDb": 12.0
+      },
+      {
+       "atSec": 137.5,
+       "dipSec": 6.8,
+       "jumpDb": 6.8
+      },
+      {
+       "atSec": 154.5,
+       "dipSec": 3.0,
+       "jumpDb": 9.2
+      }
+     ],
+     "dropCount": 3,
+     "lowShare": 0.684,
+     "kickPunch": 0.71,
+     "onsetsPerSec": 3.5,
+     "crestDb": 12.3,
+     "lraDb": 9.5,
+     "vsVerified": {
+      "lufsDelta": -0.1,
+      "lowShareDelta": 0.045,
+      "kickPunchDelta": -0.05,
+      "onsetDelta": 0.11
+     },
+     "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+    },
+    {
+     "take": 2,
+     "verdict": "warn",
+     "reasons": [
+      "lyric check partial: 54% of lines recognised"
+     ],
+     "durationSec": 224.4,
+     "measuredBpm": 117.5,
+     "bpmFactor": 1,
+     "targetBpm": 120,
+     "bpmErrPct": 2.1,
+     "lufs": -12.6,
+     "peakDbfs": -0.19,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 1.2,
+     "contentEndSec": 224.3,
+     "vocalCoverage": 0.34,
+     "vocalSpanSec": [
+      0.3,
+      222.3
+     ],
+     "vocalF0MedianHz": 511,
+     "lyricLineRecall": 0.538,
+     "lyricUnclearSections": [
+      "Verse 1",
+      "Verse 2",
+      "Build",
+      "silence",
+      "Outro"
+     ],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 25.5,
+       "dipSec": 25.5,
+       "jumpDb": 5.0
+      },
+      {
+       "atSec": 49.5,
+       "dipSec": 15.5,
+       "jumpDb": 7.5
+      },
+      {
+       "atSec": 97.2,
+       "dipSec": 3.0,
+       "jumpDb": 5.3
+      },
+      {
+       "atSec": 113.5,
+       "dipSec": 3.2,
+       "jumpDb": 11.9
+      },
+      {
+       "atSec": 133.2,
+       "dipSec": 3.0,
+       "jumpDb": 12.7
+      },
+      {
+       "atSec": 149.8,
+       "dipSec": 3.0,
+       "jumpDb": 5.0
+      },
+      {
+       "atSec": 206.0,
+       "dipSec": 3.0,
+       "jumpDb": 14.3
+      }
+     ],
+     "dropCount": 7,
+     "lowShare": 0.708,
+     "kickPunch": 0.88,
+     "onsetsPerSec": 3.49,
+     "crestDb": 12.7,
+     "lraDb": 11.5,
+     "vsVerified": {
+      "lufsDelta": -0.4,
+      "lowShareDelta": 0.069,
+      "kickPunchDelta": 0.12,
+      "onsetDelta": 0.1
+     },
+     "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+    }
+   ]
+  },
+  "ia_06_bunker_radio": {
+   "title": "Bunker Radio",
+   "id": "ia_06",
+   "pick": 1,
+   "takes": [
+    {
+     "take": 1,
+     "verdict": "warn",
+     "reasons": [
+      "hard-stop ending (clean stop, not truncated)",
+      "lyric check partial: 55% of lines recognised"
+     ],
+     "durationSec": 225.0,
+     "measuredBpm": 129.2,
+     "bpmFactor": 1,
+     "targetBpm": 128,
+     "bpmErrPct": 0.9,
+     "lufs": -12.4,
+     "peakDbfs": -0.12,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 0.2,
+     "contentEndSec": 224.5,
+     "vocalCoverage": 0.465,
+     "vocalSpanSec": [
+      4.2,
+      207.6
+     ],
+     "vocalF0MedianHz": 234,
+     "lyricLineRecall": 0.545,
+     "lyricUnclearSections": [
+      "Intro",
+      "sudden stop",
+      "Verse 2",
+      "Breakdown",
+      "Outro"
+     ],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 98.5,
+       "dipSec": 17.8,
+       "jumpDb": 6.3
+      },
+      {
+       "atSec": 113.5,
+       "dipSec": 3.0,
+       "jumpDb": 5.4
+      },
+      {
+       "atSec": 163.8,
+       "dipSec": 5.8,
+       "jumpDb": 8.4
+      }
+     ],
+     "dropCount": 3,
+     "lowShare": 0.631,
+     "kickPunch": 0.82,
+     "onsetsPerSec": 3.45,
+     "crestDb": 13.1,
+     "lraDb": 8.4,
+     "vsVerified": {
+      "lufsDelta": -0.2,
+      "lowShareDelta": -0.008,
+      "kickPunchDelta": 0.06,
+      "onsetDelta": 0.06
+     },
+     "beatsVerifiedOn": "4/4 (loudness, low end, kick punch, onset density)"
+    },
+    {
+     "take": 2,
+     "verdict": "warn",
+     "reasons": [
+      "ending cut at the length limit (last hit clipped)",
+      "lyric check partial: 48% of lines recognised"
+     ],
+     "durationSec": 225.2,
+     "measuredBpm": 129.2,
+     "bpmFactor": 1,
+     "targetBpm": 128,
+     "bpmErrPct": 0.9,
+     "lufs": -12.4,
+     "peakDbfs": -0.51,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 0.5,
+     "contentEndSec": 224.9,
+     "vocalCoverage": 0.466,
+     "vocalSpanSec": [
+      11.3,
+      214.0
+     ],
+     "vocalF0MedianHz": 117,
+     "lyricLineRecall": 0.485,
+     "lyricUnclearSections": [
+      "Intro",
+      "sudden stop",
+      "Breakdown",
+      "Outro"
+     ],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 125.0,
+       "dipSec": 7.5,
+       "jumpDb": 4.9
+      },
+      {
+       "atSec": 169.0,
+       "dipSec": 3.0,
+       "jumpDb": 7.7
+      }
+     ],
+     "dropCount": 2,
+     "lowShare": 0.635,
+     "kickPunch": 0.72,
+     "onsetsPerSec": 4.84,
+     "crestDb": 12.9,
+     "lraDb": 7.5,
+     "vsVerified": {
+      "lufsDelta": -0.2,
+      "lowShareDelta": -0.004,
+      "kickPunchDelta": -0.04,
+      "onsetDelta": 1.45
+     },
+     "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+    }
+   ]
+  },
+  "ia_07_grit_in_the_gear": {
+   "title": "Grit in the Gear",
+   "id": "ia_07",
+   "pick": 2,
+   "takes": [
+    {
+     "take": 1,
+     "verdict": "warn",
+     "reasons": [
+      "lyric check partial: 44% of lines recognised"
+     ],
+     "durationSec": 224.8,
+     "measuredBpm": 143.6,
+     "bpmFactor": 1,
+     "targetBpm": 140,
+     "bpmErrPct": 2.5,
+     "lufs": -12.4,
+     "peakDbfs": -0.78,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 0.3,
+     "contentEndSec": 223.9,
+     "vocalCoverage": 0.59,
+     "vocalSpanSec": [
+      7.2,
+      216.6
+     ],
+     "vocalF0MedianHz": 706,
+     "lyricLineRecall": 0.435,
+     "lyricUnclearSections": [
+      "Drop"
+     ],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 68.2,
+       "dipSec": 68.2,
+       "jumpDb": 6.1
+      },
+      {
+       "atSec": 214.8,
+       "dipSec": 3.0,
+       "jumpDb": 8.6
+      }
+     ],
+     "dropCount": 2,
+     "lowShare": 0.605,
+     "kickPunch": 0.66,
+     "onsetsPerSec": 2.93,
+     "crestDb": 13.1,
+     "lraDb": 8.2,
+     "vsVerified": {
+      "lufsDelta": -0.2,
+      "lowShareDelta": -0.034,
+      "kickPunchDelta": -0.1,
+      "onsetDelta": -0.46
+     },
+     "beatsVerifiedOn": "1/4 (loudness, low end, kick punch, onset density)"
+    },
+    {
+     "take": 2,
+     "verdict": "pass",
+     "reasons": [],
+     "durationSec": 224.4,
+     "measuredBpm": 143.6,
+     "bpmFactor": 1,
+     "targetBpm": 140,
+     "bpmErrPct": 2.5,
+     "lufs": -12.3,
+     "peakDbfs": -0.41,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 1.7,
+     "contentEndSec": 223.7,
+     "vocalCoverage": 0.61,
+     "vocalSpanSec": [
+      13.8,
+      222.5
+     ],
+     "vocalF0MedianHz": 765,
+     "lyricLineRecall": 0.783,
+     "lyricUnclearSections": [
+      "Build",
+      "Breakdown"
+     ],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 96.0,
+       "dipSec": 7.5,
+       "jumpDb": 5.1
+      },
+      {
+       "atSec": 136.8,
+       "dipSec": 13.0,
+       "jumpDb": 5.1
+      }
+     ],
+     "dropCount": 2,
+     "lowShare": 0.65,
+     "kickPunch": 0.79,
+     "onsetsPerSec": 2.81,
+     "crestDb": 13.5,
+     "lraDb": 10.2,
+     "vsVerified": {
+      "lufsDelta": -0.1,
+      "lowShareDelta": 0.011,
+      "kickPunchDelta": 0.03,
+      "onsetDelta": -0.58
+     },
+     "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+    }
+   ]
+  },
+  "ia_08_static_mass": {
+   "title": "Static Mass",
+   "id": "ia_08",
+   "pick": 2,
+   "takes": [
+    {
+     "take": 1,
+     "verdict": "warn",
+     "reasons": [
+      "no clear dip-then-slam drop found in the energy curve"
+     ],
+     "durationSec": 204.0,
+     "measuredBpm": 136.0,
+     "bpmFactor": 1,
+     "targetBpm": 135,
+     "bpmErrPct": 0.7,
+     "lufs": -11.3,
+     "peakDbfs": -1.36,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 0.7,
+     "contentEndSec": 203.0,
+     "vocalCoverage": 0.15,
+     "vocalSpanSec": [
+      22.2,
+      197.8
+     ],
+     "vocalF0MedianHz": 787,
+     "lyricLineRecall": 0.0,
+     "lyricUnclearSections": [],
+     "requestedVoice": "m",
+     "drops": [],
+     "dropCount": 0,
+     "lowShare": 0.584,
+     "kickPunch": 0.68,
+     "onsetsPerSec": 3.31,
+     "crestDb": 11.8,
+     "lraDb": 9.6,
+     "vsVerified": {
+      "lufsDelta": 0.9,
+      "lowShareDelta": -0.055,
+      "kickPunchDelta": -0.08,
+      "onsetDelta": -0.08
+     },
+     "beatsVerifiedOn": "1/4 (loudness, low end, kick punch, onset density)"
+    },
+    {
+     "take": 2,
+     "verdict": "pass",
+     "reasons": [],
+     "durationSec": 208.0,
+     "measuredBpm": 136.0,
+     "bpmFactor": 1,
+     "targetBpm": 135,
+     "bpmErrPct": 0.7,
+     "lufs": -11.5,
+     "peakDbfs": -1.18,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 1.8,
+     "contentEndSec": 207.9,
+     "vocalCoverage": 0.273,
+     "vocalSpanSec": [
+      31.3,
+      218.2
+     ],
+     "vocalF0MedianHz": 662,
+     "lyricLineRecall": 0.0,
+     "lyricUnclearSections": [],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 21.5,
+       "dipSec": 20.2,
+       "jumpDb": 4.6
+      },
+      {
+       "atSec": 60.8,
+       "dipSec": 10.0,
+       "jumpDb": 4.5
+      },
+      {
+       "atSec": 98.2,
+       "dipSec": 15.8,
+       "jumpDb": 5.3
+      },
+      {
+       "atSec": 121.0,
+       "dipSec": 3.0,
+       "jumpDb": 6.2
+      },
+      {
+       "atSec": 142.5,
+       "dipSec": 5.2,
+       "jumpDb": 6.2
+      },
+      {
+       "atSec": 187.5,
+       "dipSec": 3.0,
+       "jumpDb": 8.0
+      }
+     ],
+     "dropCount": 6,
+     "lowShare": 0.651,
+     "kickPunch": 0.77,
+     "onsetsPerSec": 5.73,
+     "crestDb": 11.8,
+     "lraDb": 7.7,
+     "vsVerified": {
+      "lufsDelta": 0.7,
+      "lowShareDelta": 0.012,
+      "kickPunchDelta": 0.01,
+      "onsetDelta": 2.34
+     },
+     "beatsVerifiedOn": "4/4 (loudness, low end, kick punch, onset density)"
+    }
+   ]
+  },
+  "ia_09_four_two_zero_nine": {
+   "title": "Four Two Zero Nine",
+   "id": "ia_09",
+   "pick": 2,
+   "takes": [
+    {
+     "take": 1,
+     "verdict": "warn",
+     "reasons": [
+      "peak -0.01 dBFS (1 clipped sample, inaudible)",
+      "lyric check weak: 26% of lines recognised (shouted/distorted vocals)"
+     ],
+     "durationSec": 224.0,
+     "measuredBpm": 136.0,
+     "bpmFactor": 1,
+     "targetBpm": 136,
+     "bpmErrPct": 0.0,
+     "lufs": -12.3,
+     "peakDbfs": -0.01,
+     "clipSamples": 1,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 1.4,
+     "contentEndSec": 223.9,
+     "vocalCoverage": 0.479,
+     "vocalSpanSec": [
+      5.8,
+      222.7
+     ],
+     "vocalF0MedianHz": 313,
+     "lyricLineRecall": 0.265,
+     "lyricUnclearSections": [
+      "Verse 1",
+      "Build",
+      "Verse 2",
+      "Breakdown"
+     ],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 41.5,
+       "dipSec": 41.2,
+       "jumpDb": 9.2
+      },
+      {
+       "atSec": 99.8,
+       "dipSec": 15.5,
+       "jumpDb": 4.8
+      },
+      {
+       "atSec": 159.2,
+       "dipSec": 3.0,
+       "jumpDb": 7.7
+      }
+     ],
+     "dropCount": 3,
+     "lowShare": 0.632,
+     "kickPunch": 0.81,
+     "onsetsPerSec": 5.77,
+     "crestDb": 13.8,
+     "lraDb": 9.5,
+     "vsVerified": {
+      "lufsDelta": -0.1,
+      "lowShareDelta": -0.007,
+      "kickPunchDelta": 0.05,
+      "onsetDelta": 2.38
+     },
+     "beatsVerifiedOn": "4/4 (loudness, low end, kick punch, onset density)"
+    },
+    {
+     "take": 2,
+     "verdict": "pass",
+     "reasons": [],
+     "durationSec": 224.2,
+     "measuredBpm": 136.0,
+     "bpmFactor": 1,
+     "targetBpm": 136,
+     "bpmErrPct": 0.0,
+     "lufs": -12.2,
+     "peakDbfs": -0.46,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 1.3,
+     "contentEndSec": 223.8,
+     "vocalCoverage": 0.595,
+     "vocalSpanSec": [
+      2.8,
+      223.9
+     ],
+     "vocalF0MedianHz": 728,
+     "lyricLineRecall": 0.735,
+     "lyricUnclearSections": [
+      "Breakdown"
+     ],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 41.2,
+       "dipSec": 5.2,
+       "jumpDb": 5.6
+      },
+      {
+       "atSec": 56.2,
+       "dipSec": 3.0,
+       "jumpDb": 5.6
+      },
+      {
+       "atSec": 111.2,
+       "dipSec": 6.0,
+       "jumpDb": 6.1
+      },
+      {
+       "atSec": 173.2,
+       "dipSec": 4.8,
+       "jumpDb": 11.5
+      },
+      {
+       "atSec": 191.8,
+       "dipSec": 3.0,
+       "jumpDb": 5.3
+      }
+     ],
+     "dropCount": 5,
+     "lowShare": 0.615,
+     "kickPunch": 0.7,
+     "onsetsPerSec": 2.79,
+     "crestDb": 13.2,
+     "lraDb": 8.1,
+     "vsVerified": {
+      "lufsDelta": 0.0,
+      "lowShareDelta": -0.024,
+      "kickPunchDelta": -0.06,
+      "onsetDelta": -0.6
+     },
+     "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+    }
+   ]
+  },
+  "ia_10_zero_hour": {
+   "title": "Zero Hour",
+   "id": "ia_10",
+   "pick": 2,
+   "takes": [
+    {
+     "take": 1,
+     "verdict": "warn",
+     "reasons": [
+      "no clear dip-then-slam drop found in the energy curve",
+      "softer than The Verified (-12.9 vs -12.2 LUFS)"
+     ],
+     "durationSec": 224.5,
+     "measuredBpm": 129.2,
+     "bpmFactor": 1,
+     "targetBpm": 126,
+     "bpmErrPct": 2.5,
+     "lufs": -12.9,
+     "peakDbfs": -1.81,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 1.2,
+     "contentEndSec": 223.5,
+     "vocalCoverage": 0.024,
+     "vocalSpanSec": [
+      59.2,
+      162.7
+     ],
+     "vocalF0MedianHz": 260,
+     "lyricLineRecall": 0.0,
+     "lyricUnclearSections": [],
+     "requestedVoice": "m",
+     "drops": [],
+     "dropCount": 0,
+     "lowShare": 0.502,
+     "kickPunch": 0.76,
+     "onsetsPerSec": 7.01,
+     "crestDb": 13.0,
+     "lraDb": 8.2,
+     "vsVerified": {
+      "lufsDelta": -0.7,
+      "lowShareDelta": -0.137,
+      "kickPunchDelta": 0.0,
+      "onsetDelta": 3.62
+     },
+     "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+    },
+    {
+     "take": 2,
+     "verdict": "pass",
+     "reasons": [],
+     "durationSec": 224.8,
+     "measuredBpm": 129.2,
+     "bpmFactor": 1,
+     "targetBpm": 126,
+     "bpmErrPct": 2.5,
+     "lufs": -11.3,
+     "peakDbfs": -0.23,
+     "clipSamples": 0,
+     "midGaps": [],
+     "intentionalStops": [],
+     "endFadeSec": 0.8,
+     "contentEndSec": 224.3,
+     "vocalCoverage": 0.013,
+     "vocalSpanSec": [
+      155.7,
+      168.1
+     ],
+     "vocalF0MedianHz": 0,
+     "lyricLineRecall": 0.0,
+     "lyricUnclearSections": [],
+     "requestedVoice": "m",
+     "drops": [
+      {
+       "atSec": 110.5,
+       "dipSec": 6.0,
+       "jumpDb": 5.2
+      }
+     ],
+     "dropCount": 1,
+     "lowShare": 0.628,
+     "kickPunch": 0.79,
+     "onsetsPerSec": 6.96,
+     "crestDb": 12.6,
+     "lraDb": 7.7,
+     "vsVerified": {
+      "lufsDelta": 0.9,
+      "lowShareDelta": -0.011,
+      "kickPunchDelta": 0.03,
+      "onsetDelta": 3.57
+     },
+     "beatsVerifiedOn": "4/4 (loudness, low end, kick punch, onset density)"
+    }
+   ]
+  }
+ }
+}

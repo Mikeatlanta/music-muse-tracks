@@ -1,0 +1,175 @@
+{
+  "id": "ia_04",
+  "title": "Checkpoint Hymn",
+  "collection": "industrial",
+  "album": "Bunker Club: Industrial Assault",
+  "track": 4,
+  "slug": "ia_04_checkpoint_hymn",
+  "leadVoice": "Male. Verses whispered with a sneer, close to the mic; chorus a raw snarl with crowd shouts. A German border-guard voice at the start.",
+  "model": "V6",
+  "style": "Industrial metal EBM crossover, 132 BPM, distorted four-on-the-floor kick, down-tuned chugging guitar, gritty sequenced bass, sneering snarled male vocal, mysterious European, abrupt stops, explosive drops, anthemic",
+  "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+  "instrumental": false,
+  "vocalGender": "m",
+  "styleWeight": 0.65,
+  "weirdnessConstraint": 0.5,
+  "audioWeight": 0.65,
+  "variety": 0,
+  "duration": 225,
+  "customMode": true,
+  "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+  "lyrics": "[Intro: scanner beep, bunker reverb, voice in German]\n(Papiere, bitte.)\n[cut-in: down-tuned distorted riff]\n\n[Verse 1: whispered sneer]\nGate number nine, a camera's eye\nWeighs my face and asks me why\nName and town and mother's name\nEvery answer, still the same\n\n[Pre-Chorus: snarled]\nEmpty my pockets, empty my past\nEmpty the room, it's emptying fast\n\n[Build: snare roll, riser, filter sweep]\nShow me your hands\nShow me your hands\nShow me your hands\n\n[sudden stop]\n(whispered: Gladly.)\n\n[Drop: guitar chug, distorted kick, crowd chant, fists up]\nHands up! Nothing in them!\nHands up! Nothing to hide!\nHands up! Ten thousand empty hands\nComing through the line!\n\n[Verse 2: whispered sneer, metallic percussion]\nThey check the stamp, they check the seal\nThey never check the way we feel\nThe queue goes back a hundred miles\nAnd every face has learned to smile\n\n[Breakdown: half-time, radio voice]\n(radio voice: Gate nine is closed.)\n(radio voice: Gate nine is... open.)\n\n[Build: snare roll, riser, crowd]\nShow me your hands\nShow me your hands\n[tape stop]\n\n[Drop: full slam, crowd chant]\nHands up! Nothing in them!\nHands up! Nothing to hide!\nHands up! Ten thousand empty hands\nComing through the line!\n\n[Outro: barrier lifts, crowd roar, hard stop]",
+  "taskId": "28eb9aee6bb10fd9c2504fe7a6aaae0b",
+  "sunoClipIds": [
+    "cb1d16ea-8e1f-460e-9875-5de186ca82bf",
+    "9ce1f020-ce90-40c5-a555-36a6eef11ef4"
+  ],
+  "created": "Dec 4, 2026 1:11 PM ET",
+  "createTimeMs": 1796407918627,
+  "takes": [
+    {
+      "take": 1,
+      "clipId": "cb1d16ea-8e1f-460e-9875-5de186ca82bf",
+      "durationSec": 224.8,
+      "file": "industrial/ia_04_checkpoint_hymn_1.mp3"
+    },
+    {
+      "take": 2,
+      "clipId": "9ce1f020-ce90-40c5-a555-36a6eef11ef4",
+      "durationSec": 224.72,
+      "file": "industrial/ia_04_checkpoint_hymn_2.mp3"
+    }
+  ],
+  "sourceFiles": [
+    "industrial/ia_04_checkpoint_hymn_req.json",
+    "industrial/ia_04_checkpoint_hymn_rec.json"
+  ],
+  "cover": "industrial/covers/ia_04_checkpoint_hymn.jpg",
+  "cleanCover": "industrial/covers/clean/ia_04_checkpoint_hymn.jpg",
+  "producerBrief": "Industrial metal / EBM crossover, 132 BPM. Male. Verses whispered with a sneer, close to the mic; chorus a raw snarl with crowd shouts. A German border-guard voice at the start.",
+  "workbookAtAGlance": "Checkpoint Hymn\n\nAt a glance\n132 BPM\nVoice: Gritty male",
+  "year": 2026,
+  "qa": {
+    "title": "Checkpoint Hymn",
+    "id": "ia_04",
+    "pick": 2,
+    "takes": [
+      {
+        "take": 1,
+        "verdict": "warn",
+        "reasons": [
+          "lyric check partial: 52% of lines recognised"
+        ],
+        "durationSec": 224.8,
+        "measuredBpm": 136.0,
+        "bpmFactor": 1,
+        "targetBpm": 132,
+        "bpmErrPct": 3.0,
+        "lufs": -12.1,
+        "peakDbfs": -1.17,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 0.3,
+        "contentEndSec": 224.1,
+        "vocalCoverage": 0.52,
+        "vocalSpanSec": [
+          11.8,
+          209.7
+        ],
+        "vocalF0MedianHz": 797,
+        "lyricLineRecall": 0.52,
+        "lyricUnclearSections": [
+          "Pre-Chorus",
+          "Breakdown"
+        ],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 122.0,
+            "dipSec": 3.0,
+            "jumpDb": 10.3
+          },
+          {
+            "atSec": 156.0,
+            "dipSec": 4.8,
+            "jumpDb": 4.6
+          }
+        ],
+        "dropCount": 2,
+        "lowShare": 0.593,
+        "kickPunch": 0.72,
+        "onsetsPerSec": 4.08,
+        "crestDb": 12.9,
+        "lraDb": 7.8,
+        "vsVerified": {
+          "lufsDelta": 0.1,
+          "lowShareDelta": -0.046,
+          "kickPunchDelta": -0.04,
+          "onsetDelta": 0.69
+        },
+        "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+      },
+      {
+        "take": 2,
+        "verdict": "pass",
+        "reasons": [],
+        "durationSec": 224.7,
+        "measuredBpm": 136.0,
+        "bpmFactor": 1,
+        "targetBpm": 132,
+        "bpmErrPct": 3.0,
+        "lufs": -12.3,
+        "peakDbfs": -0.26,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 2.0,
+        "contentEndSec": 224.6,
+        "vocalCoverage": 0.554,
+        "vocalSpanSec": [
+          10.9,
+          224.1
+        ],
+        "vocalF0MedianHz": 869,
+        "lyricLineRecall": 0.8,
+        "lyricUnclearSections": [
+          "Breakdown"
+        ],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 89.0,
+            "dipSec": 20.8,
+            "jumpDb": 4.6
+          },
+          {
+            "atSec": 149.8,
+            "dipSec": 3.0,
+            "jumpDb": 12.1
+          },
+          {
+            "atSec": 191.8,
+            "dipSec": 3.0,
+            "jumpDb": 5.1
+          }
+        ],
+        "dropCount": 3,
+        "lowShare": 0.588,
+        "kickPunch": 0.8,
+        "onsetsPerSec": 4.23,
+        "crestDb": 14.1,
+        "lraDb": 9.1,
+        "vsVerified": {
+          "lufsDelta": -0.1,
+          "lowShareDelta": -0.051,
+          "kickPunchDelta": 0.04,
+          "onsetDelta": 0.84
+        },
+        "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+      }
+    ]
+  },
+  "cardLine": "Track 04 · Industrial metal / EBM crossover · 132 BPM · Gritty male vocal",
+  "genre": "EBM"
+}

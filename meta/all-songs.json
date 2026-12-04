@@ -43978,5 +43978,1775 @@
       ]
     },
     "genre": "Other"
+  },
+  {
+    "id": "ia_01",
+    "title": "Kaltstart",
+    "collection": "industrial",
+    "album": "Bunker Club: Industrial Assault",
+    "track": 1,
+    "slug": "ia_01_kaltstart",
+    "leadVoice": "Male, cold and gritty. Half-spoken, processed verses; snarled, gang-shouted chorus; one whispered German word at each stop.",
+    "model": "V6",
+    "style": "EBM industrial club, 124 BPM, pounding distorted four-on-the-floor kick, heavy sequenced bass, chugging guitar, snarled gang-shouted male vocal, mysterious European, explosive drops, loud wall of distortion",
+    "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+    "instrumental": false,
+    "vocalGender": "m",
+    "styleWeight": 0.8,
+    "weirdnessConstraint": 0.5,
+    "audioWeight": 0.65,
+    "variety": 0,
+    "duration": 225,
+    "customMode": true,
+    "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+    "lyrics": "[Intro: bunker reverb, radio static, whispered in German]\n(Alle Maschinen... aufwachen.)\n[sequenced bass enters, distorted kick]\n\n[Verse 1: half-spoken, gritty processed male vocal]\nFrost on the turbine\nBreath on the glass\nSix o'clock siren\nCount us as we pass\nIron in the marrow\nRust in the song\nThey wind us every morning\nWe've been wound too long\n\n[Build: snare roll, riser, filter sweep]\nHands on the lever\nHands on the lever\nHands on the lever\n\n[sudden stop]\n(whispered: Jetzt.)\n\n[Drop: distorted kick slams in, chugging guitar riff, crowd chant]\nKALTSTART!\nTurn the key in the cold\nKALTSTART!\nNothing moves till we're told\nKALTSTART!\nThen we move on our own\n\n[Verse 2: half-spoken, metallic percussion]\nBadge on the collar\nCode on the wrist\nEvery name a number\nEvery number on a list\nThe foreman sleeps in daylight\nThe cameras never blink\nBut a cold engine idles\nAnd a cold man starts to think\n\n[Breakdown: half-time, bass alone, radio voice]\n(radio voice: Line seven, report.)\n(radio voice: Line seven... does not report.)\n\n[Build: snare roll, riser, crowd clapping]\nHands on the lever\nHands on the lever\n[tape stop]\n\n[Drop: full slam, crowd chant, fists up]\nKALTSTART!\nTurn the key in the cold\nKALTSTART!\nNothing moves till we're told\nKALTSTART!\nThen we move on our own\n\n[Outro: engine dies, one whispered word]\n(whispered: Warm.)",
+    "taskId": "d348ab82872b92f5a3c3c2a8d30b4103",
+    "sunoClipIds": [
+      "6436cf94-c1e0-4bbf-82d1-9874158e971e",
+      "5eef1f30-fc0b-4257-a6ff-5b5b45156691"
+    ],
+    "created": "Dec 4, 2026 1:17 PM ET",
+    "createTimeMs": 1796408236736,
+    "takes": [
+      {
+        "take": 1,
+        "clipId": "6436cf94-c1e0-4bbf-82d1-9874158e971e",
+        "durationSec": 224.0,
+        "file": "industrial/ia_01_kaltstart_1.mp3"
+      },
+      {
+        "take": 2,
+        "clipId": "5eef1f30-fc0b-4257-a6ff-5b5b45156691",
+        "durationSec": 224.8,
+        "file": "industrial/ia_01_kaltstart_2.mp3"
+      }
+    ],
+    "sourceFiles": [
+      "industrial/ia_01_kaltstart_req.json",
+      "industrial/ia_01_kaltstart_rec.json"
+    ],
+    "cover": "industrial/covers/ia_01_kaltstart.jpg",
+    "cleanCover": "industrial/covers/clean/ia_01_kaltstart.jpg",
+    "producerBrief": "EBM / electro-industrial, 124 BPM. Male, cold and gritty. Half-spoken, processed verses; snarled, gang-shouted chorus; one whispered German word at each stop.",
+    "workbookAtAGlance": "Kaltstart\n\nAt a glance\n124 BPM\nVoice: Gritty male",
+    "year": 2026,
+    "qa": {
+      "title": "Kaltstart",
+      "id": "ia_01",
+      "pick": 2,
+      "takes": [
+        {
+          "take": 1,
+          "verdict": "warn",
+          "reasons": [
+            "lyric check weak: 33% of lines recognised (shouted/distorted vocals)",
+            "softer than The Verified (-13.1 vs -12.2 LUFS)"
+          ],
+          "durationSec": 224.0,
+          "measuredBpm": 129.2,
+          "bpmFactor": 1,
+          "targetBpm": 124,
+          "bpmErrPct": 4.2,
+          "lufs": -13.1,
+          "peakDbfs": -1.12,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 1.2,
+          "contentEndSec": 223.9,
+          "vocalCoverage": 0.382,
+          "vocalSpanSec": [
+            37.1,
+            210.5
+          ],
+          "vocalF0MedianHz": 353,
+          "lyricLineRecall": 0.333,
+          "lyricUnclearSections": [
+            "Intro",
+            "Drop",
+            "Breakdown"
+          ],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 52.2,
+              "dipSec": 10.8,
+              "jumpDb": 4.8
+            },
+            {
+              "atSec": 96.8,
+              "dipSec": 3.0,
+              "jumpDb": 6.9
+            }
+          ],
+          "dropCount": 2,
+          "lowShare": 0.563,
+          "kickPunch": 0.73,
+          "onsetsPerSec": 4.74,
+          "crestDb": 13.5,
+          "lraDb": 7.9,
+          "vsVerified": {
+            "lufsDelta": -0.9,
+            "lowShareDelta": -0.076,
+            "kickPunchDelta": -0.03,
+            "onsetDelta": 1.35
+          },
+          "beatsVerifiedOn": "1/4 (loudness, low end, kick punch, onset density)"
+        },
+        {
+          "take": 2,
+          "verdict": "pass",
+          "reasons": [],
+          "durationSec": 224.8,
+          "measuredBpm": 129.2,
+          "bpmFactor": 1,
+          "targetBpm": 124,
+          "bpmErrPct": 4.2,
+          "lufs": -11.8,
+          "peakDbfs": -0.15,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 2.0,
+          "contentEndSec": 223.8,
+          "vocalCoverage": 0.475,
+          "vocalSpanSec": [
+            8.7,
+            201.0
+          ],
+          "vocalF0MedianHz": 892,
+          "lyricLineRecall": 0.633,
+          "lyricUnclearSections": [
+            "Intro",
+            "Breakdown"
+          ],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 48.2,
+              "dipSec": 9.8,
+              "jumpDb": 4.9
+            }
+          ],
+          "dropCount": 1,
+          "lowShare": 0.561,
+          "kickPunch": 0.77,
+          "onsetsPerSec": 5.7,
+          "crestDb": 13.1,
+          "lraDb": 8.8,
+          "vsVerified": {
+            "lufsDelta": 0.4,
+            "lowShareDelta": -0.078,
+            "kickPunchDelta": 0.01,
+            "onsetDelta": 2.31
+          },
+          "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+        }
+      ]
+    },
+    "cardLine": "Track 01 · EBM / electro-industrial · 124 BPM · Gritty male vocal",
+    "genre": "EBM"
+  },
+  {
+    "id": "ia_02",
+    "title": "Curfew Bells",
+    "collection": "industrial",
+    "album": "Bunker Club: Industrial Assault",
+    "track": 2,
+    "slug": "ia_02_curfew_bells",
+    "leadVoice": "Male, distorted and screamed through grit; whispered pre-chorus; crowd shouting the hook. Opens with a French radio announcement.",
+    "model": "V6",
+    "style": "Aggrotech industrial club, 138 BPM, pounding distorted kick, metal clang percussion, heavy saw bass, screamed distorted male vocal, crowd chants, mysterious European, explosive drops, loud wall of distortion",
+    "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+    "instrumental": false,
+    "vocalGender": "m",
+    "styleWeight": 0.8,
+    "weirdnessConstraint": 0.5,
+    "audioWeight": 0.65,
+    "variety": 0,
+    "duration": 225,
+    "customMode": true,
+    "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+    "lyrics": "[Intro: distant cathedral bell, bunker reverb, radio voice in French]\n(Couvre-feu. Rentrez chez vous.)\n[cut-in: distorted riff]\n\n[Verse 1: snarled, distorted male vocal]\nNine o'clock, the drones fly low\nSearchlights paint the street like snow\nEvery window drawn and still\nEvery door against its will\n\n[Pre-Chorus: whispered]\nThey said count the chimes and hide\nWe counted. Then we came outside.\n\n[Build: snare roll, riser, crowd counting]\nOne bell! Two bell! Three bell! Four!\nOne bell! Two bell! Three bell! Four!\n\n[sudden stop]\n\n[Drop: crowd chant, fists up]\nRing the curfew bells!\nWe don't go home!\nRing the curfew bells!\nThe night's our own!\nLet them count the chimes\nWe'll count the crowd\nRing the curfew bells\nRing 'em loud!\n\n[Verse 2: screamed, metallic percussion]\nKitchen pans and fire doors\nHammers on the factory floors\nEvery railing, every pipe\nStrikes the hour, strikes it right\n\n[Pre-Chorus: whispered]\nThey built the tower to own the time\nWe climbed the tower. The rope is mine.\n\n[Breakdown: half-time, bells only, bunker reverb]\n(whispered in French: Encore.)\n\n[Build: snare roll, riser, crowd counting]\nOne bell! Two bell! Three bell! Four!\n[tape stop]\n\n[Drop: crowd chant, fists up]\nRing the curfew bells!\nWe don't go home!\nRing the curfew bells!\nThe night's our own!\nLet them count the chimes\nWe'll count the crowd\nRing the curfew bells\nRing 'em loud!\n\n[Outro: one last bell, hard cut to silence]",
+    "taskId": "77c487a087970aa8b01af56b081106e6",
+    "sunoClipIds": [
+      "2119d64f-f695-4934-90ec-3e94fb62f7b1",
+      "9d79ca61-8163-49d2-90ca-8ef2b66a32b3"
+    ],
+    "created": "Dec 4, 2026 1:17 PM ET",
+    "createTimeMs": 1796408232603,
+    "takes": [
+      {
+        "take": 1,
+        "clipId": "2119d64f-f695-4934-90ec-3e94fb62f7b1",
+        "durationSec": 224.8,
+        "file": "industrial/ia_02_curfew_bells_1.mp3"
+      },
+      {
+        "take": 2,
+        "clipId": "9d79ca61-8163-49d2-90ca-8ef2b66a32b3",
+        "durationSec": 224.8,
+        "file": "industrial/ia_02_curfew_bells_2.mp3"
+      }
+    ],
+    "sourceFiles": [
+      "industrial/ia_02_curfew_bells_req.json",
+      "industrial/ia_02_curfew_bells_rec.json"
+    ],
+    "cover": "industrial/covers/ia_02_curfew_bells.jpg",
+    "cleanCover": "industrial/covers/clean/ia_02_curfew_bells.jpg",
+    "producerBrief": "Aggrotech, 138 BPM. Male, distorted and screamed through grit; whispered pre-chorus; crowd shouting the hook. Opens with a French radio announcement.",
+    "workbookAtAGlance": "Curfew Bells\n\nAt a glance\n138 BPM\nVoice: Gritty male",
+    "year": 2026,
+    "qa": {
+      "title": "Curfew Bells",
+      "id": "ia_02",
+      "pick": 2,
+      "takes": [
+        {
+          "take": 1,
+          "verdict": "warn",
+          "reasons": [
+            "lyric check partial: 58% of lines recognised"
+          ],
+          "durationSec": 224.8,
+          "measuredBpm": 136.0,
+          "bpmFactor": 1,
+          "targetBpm": 138,
+          "bpmErrPct": 1.4,
+          "lufs": -12.3,
+          "peakDbfs": -0.03,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 1.1,
+          "contentEndSec": 224.7,
+          "vocalCoverage": 0.639,
+          "vocalSpanSec": [
+            3.6,
+            212.3
+          ],
+          "vocalF0MedianHz": 783,
+          "lyricLineRecall": 0.576,
+          "lyricUnclearSections": [
+            "Intro",
+            "Verse 1",
+            "Pre-Chorus",
+            "Breakdown"
+          ],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 48.0,
+              "dipSec": 12.5,
+              "jumpDb": 5.4
+            },
+            {
+              "atSec": 92.8,
+              "dipSec": 33.5,
+              "jumpDb": 6.7
+            },
+            {
+              "atSec": 108.0,
+              "dipSec": 3.0,
+              "jumpDb": 5.4
+            },
+            {
+              "atSec": 176.8,
+              "dipSec": 3.0,
+              "jumpDb": 8.2
+            }
+          ],
+          "dropCount": 4,
+          "lowShare": 0.593,
+          "kickPunch": 0.7,
+          "onsetsPerSec": 4.39,
+          "crestDb": 13.4,
+          "lraDb": 8.3,
+          "vsVerified": {
+            "lufsDelta": -0.1,
+            "lowShareDelta": -0.046,
+            "kickPunchDelta": -0.06,
+            "onsetDelta": 1.0
+          },
+          "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+        },
+        {
+          "take": 2,
+          "verdict": "pass",
+          "reasons": [],
+          "durationSec": 224.8,
+          "measuredBpm": 136.0,
+          "bpmFactor": 1,
+          "targetBpm": 138,
+          "bpmErrPct": 1.4,
+          "lufs": -12.4,
+          "peakDbfs": -0.15,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 1.6,
+          "contentEndSec": 224.7,
+          "vocalCoverage": 0.606,
+          "vocalSpanSec": [
+            1.8,
+            222.9
+          ],
+          "vocalF0MedianHz": 417,
+          "lyricLineRecall": 0.606,
+          "lyricUnclearSections": [
+            "Intro",
+            "Breakdown"
+          ],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 44.2,
+              "dipSec": 43.8,
+              "jumpDb": 4.9
+            },
+            {
+              "atSec": 92.5,
+              "dipSec": 3.0,
+              "jumpDb": 4.6
+            },
+            {
+              "atSec": 164.8,
+              "dipSec": 3.0,
+              "jumpDb": 4.8
+            },
+            {
+              "atSec": 181.5,
+              "dipSec": 3.0,
+              "jumpDb": 5.0
+            }
+          ],
+          "dropCount": 4,
+          "lowShare": 0.578,
+          "kickPunch": 0.8,
+          "onsetsPerSec": 3.93,
+          "crestDb": 13.8,
+          "lraDb": 8.4,
+          "vsVerified": {
+            "lufsDelta": -0.2,
+            "lowShareDelta": -0.061,
+            "kickPunchDelta": 0.04,
+            "onsetDelta": 0.54
+          },
+          "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+        }
+      ]
+    },
+    "cardLine": "Track 02 · Aggrotech · 138 BPM · Gritty male vocal",
+    "genre": "Aggrotech"
+  },
+  {
+    "id": "ia_03",
+    "title": "Turbinenhalle",
+    "collection": "industrial",
+    "album": "Bunker Club: Industrial Assault",
+    "track": 3,
+    "slug": "ia_03_turbinenhalle",
+    "leadVoice": "Instrumental. Only chopped, reverbed German radio and factory-announcement samples.",
+    "model": "V6",
+    "style": "Industrial techno instrumental, 130 BPM, distorted pounding kick, clanging metal percussion, gritty sequenced bass, German radio samples, mysterious European, abrupt stops, euphoric build-ups, explosive drops",
+    "negativeTags": "vocals, singing, synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow",
+    "instrumental": true,
+    "vocalGender": "m",
+    "styleWeight": 0.65,
+    "weirdnessConstraint": 0.5,
+    "audioWeight": 0.65,
+    "variety": 0,
+    "duration": 225,
+    "customMode": true,
+    "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+    "lyrics": "[Intro: factory hall ambience, bunker reverb, German radio sample]\n[cut-in: distorted kick and sequenced bass]\n[Build: snare roll, riser, filter sweep]\n[sudden stop]\n[Drop: pounding distorted kick, clanging metal percussion]\n[Breakdown: half-time, radio voice, metallic echoes]\n[Build: snare roll, riser]\n[tape stop]\n[Drop: full slam]\n[Outro: hall doors slam, silence]",
+    "taskId": "b45963e09dc064c2e1e0619afc69b4c3",
+    "sunoClipIds": [
+      "34b86c01-c3c5-4585-ac8d-e7553825dfbb",
+      "7933cf50-ab6c-4498-8f63-14bc12a87bd8"
+    ],
+    "created": "Dec 4, 2026 1:11 PM ET",
+    "createTimeMs": 1796407898608,
+    "takes": [
+      {
+        "take": 1,
+        "clipId": "34b86c01-c3c5-4585-ac8d-e7553825dfbb",
+        "durationSec": 223.96,
+        "file": "industrial/ia_03_turbinenhalle_1.mp3"
+      },
+      {
+        "take": 2,
+        "clipId": "7933cf50-ab6c-4498-8f63-14bc12a87bd8",
+        "durationSec": 224.76,
+        "file": "industrial/ia_03_turbinenhalle_2.mp3"
+      }
+    ],
+    "sourceFiles": [
+      "industrial/ia_03_turbinenhalle_req.json",
+      "industrial/ia_03_turbinenhalle_rec.json"
+    ],
+    "cover": "industrial/covers/ia_03_turbinenhalle.jpg",
+    "cleanCover": "industrial/covers/clean/ia_03_turbinenhalle.jpg",
+    "producerBrief": "Industrial techno (instrumental), 130 BPM. Instrumental. Only chopped, reverbed German radio and factory-announcement samples.",
+    "workbookAtAGlance": "Turbinenhalle\n\nAt a glance\n130 BPM\nVoice: Instrumental",
+    "year": 2026,
+    "qa": {
+      "title": "Turbinenhalle",
+      "id": "ia_03",
+      "pick": 2,
+      "takes": [
+        {
+          "take": 1,
+          "verdict": "pass",
+          "reasons": [],
+          "durationSec": 224.0,
+          "measuredBpm": 136.0,
+          "bpmFactor": 1,
+          "targetBpm": 130,
+          "bpmErrPct": 4.6,
+          "lufs": -11.9,
+          "peakDbfs": -1.72,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 2.1,
+          "contentEndSec": 222.6,
+          "vocalCoverage": 0.026,
+          "vocalSpanSec": [
+            7.7,
+            196.8
+          ],
+          "vocalF0MedianHz": 439,
+          "lyricLineRecall": 0.0,
+          "lyricUnclearSections": [],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 146.2,
+              "dipSec": 3.0,
+              "jumpDb": 4.9
+            }
+          ],
+          "dropCount": 1,
+          "lowShare": 0.526,
+          "kickPunch": 0.69,
+          "onsetsPerSec": 6.67,
+          "crestDb": 12.5,
+          "lraDb": 10.1,
+          "vsVerified": {
+            "lufsDelta": 0.3,
+            "lowShareDelta": -0.113,
+            "kickPunchDelta": -0.07,
+            "onsetDelta": 3.28
+          },
+          "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+        },
+        {
+          "take": 2,
+          "verdict": "pass",
+          "reasons": [],
+          "durationSec": 224.8,
+          "measuredBpm": 136.0,
+          "bpmFactor": 1,
+          "targetBpm": 130,
+          "bpmErrPct": 4.6,
+          "lufs": -11.6,
+          "peakDbfs": -0.75,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 1.2,
+          "contentEndSec": 224.6,
+          "vocalCoverage": 0.047,
+          "vocalSpanSec": [
+            8.0,
+            176.7
+          ],
+          "vocalF0MedianHz": 697,
+          "lyricLineRecall": 0.0,
+          "lyricUnclearSections": [],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 39.5,
+              "dipSec": 33.2,
+              "jumpDb": 5.3
+            }
+          ],
+          "dropCount": 1,
+          "lowShare": 0.573,
+          "kickPunch": 0.76,
+          "onsetsPerSec": 6.41,
+          "crestDb": 12.4,
+          "lraDb": 7.4,
+          "vsVerified": {
+            "lufsDelta": 0.6,
+            "lowShareDelta": -0.066,
+            "kickPunchDelta": 0.0,
+            "onsetDelta": 3.02
+          },
+          "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+        }
+      ]
+    },
+    "cardLine": "Track 03 · Industrial techno (instrumental) · 130 BPM · Instrumental",
+    "genre": "Industrial Techno"
+  },
+  {
+    "id": "ia_04",
+    "title": "Checkpoint Hymn",
+    "collection": "industrial",
+    "album": "Bunker Club: Industrial Assault",
+    "track": 4,
+    "slug": "ia_04_checkpoint_hymn",
+    "leadVoice": "Male. Verses whispered with a sneer, close to the mic; chorus a raw snarl with crowd shouts. A German border-guard voice at the start.",
+    "model": "V6",
+    "style": "Industrial metal EBM crossover, 132 BPM, distorted four-on-the-floor kick, down-tuned chugging guitar, gritty sequenced bass, sneering snarled male vocal, mysterious European, abrupt stops, explosive drops, anthemic",
+    "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+    "instrumental": false,
+    "vocalGender": "m",
+    "styleWeight": 0.65,
+    "weirdnessConstraint": 0.5,
+    "audioWeight": 0.65,
+    "variety": 0,
+    "duration": 225,
+    "customMode": true,
+    "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+    "lyrics": "[Intro: scanner beep, bunker reverb, voice in German]\n(Papiere, bitte.)\n[cut-in: down-tuned distorted riff]\n\n[Verse 1: whispered sneer]\nGate number nine, a camera's eye\nWeighs my face and asks me why\nName and town and mother's name\nEvery answer, still the same\n\n[Pre-Chorus: snarled]\nEmpty my pockets, empty my past\nEmpty the room, it's emptying fast\n\n[Build: snare roll, riser, filter sweep]\nShow me your hands\nShow me your hands\nShow me your hands\n\n[sudden stop]\n(whispered: Gladly.)\n\n[Drop: guitar chug, distorted kick, crowd chant, fists up]\nHands up! Nothing in them!\nHands up! Nothing to hide!\nHands up! Ten thousand empty hands\nComing through the line!\n\n[Verse 2: whispered sneer, metallic percussion]\nThey check the stamp, they check the seal\nThey never check the way we feel\nThe queue goes back a hundred miles\nAnd every face has learned to smile\n\n[Breakdown: half-time, radio voice]\n(radio voice: Gate nine is closed.)\n(radio voice: Gate nine is... open.)\n\n[Build: snare roll, riser, crowd]\nShow me your hands\nShow me your hands\n[tape stop]\n\n[Drop: full slam, crowd chant]\nHands up! Nothing in them!\nHands up! Nothing to hide!\nHands up! Ten thousand empty hands\nComing through the line!\n\n[Outro: barrier lifts, crowd roar, hard stop]",
+    "taskId": "28eb9aee6bb10fd9c2504fe7a6aaae0b",
+    "sunoClipIds": [
+      "cb1d16ea-8e1f-460e-9875-5de186ca82bf",
+      "9ce1f020-ce90-40c5-a555-36a6eef11ef4"
+    ],
+    "created": "Dec 4, 2026 1:11 PM ET",
+    "createTimeMs": 1796407918627,
+    "takes": [
+      {
+        "take": 1,
+        "clipId": "cb1d16ea-8e1f-460e-9875-5de186ca82bf",
+        "durationSec": 224.8,
+        "file": "industrial/ia_04_checkpoint_hymn_1.mp3"
+      },
+      {
+        "take": 2,
+        "clipId": "9ce1f020-ce90-40c5-a555-36a6eef11ef4",
+        "durationSec": 224.72,
+        "file": "industrial/ia_04_checkpoint_hymn_2.mp3"
+      }
+    ],
+    "sourceFiles": [
+      "industrial/ia_04_checkpoint_hymn_req.json",
+      "industrial/ia_04_checkpoint_hymn_rec.json"
+    ],
+    "cover": "industrial/covers/ia_04_checkpoint_hymn.jpg",
+    "cleanCover": "industrial/covers/clean/ia_04_checkpoint_hymn.jpg",
+    "producerBrief": "Industrial metal / EBM crossover, 132 BPM. Male. Verses whispered with a sneer, close to the mic; chorus a raw snarl with crowd shouts. A German border-guard voice at the start.",
+    "workbookAtAGlance": "Checkpoint Hymn\n\nAt a glance\n132 BPM\nVoice: Gritty male",
+    "year": 2026,
+    "qa": {
+      "title": "Checkpoint Hymn",
+      "id": "ia_04",
+      "pick": 2,
+      "takes": [
+        {
+          "take": 1,
+          "verdict": "warn",
+          "reasons": [
+            "lyric check partial: 52% of lines recognised"
+          ],
+          "durationSec": 224.8,
+          "measuredBpm": 136.0,
+          "bpmFactor": 1,
+          "targetBpm": 132,
+          "bpmErrPct": 3.0,
+          "lufs": -12.1,
+          "peakDbfs": -1.17,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 0.3,
+          "contentEndSec": 224.1,
+          "vocalCoverage": 0.52,
+          "vocalSpanSec": [
+            11.8,
+            209.7
+          ],
+          "vocalF0MedianHz": 797,
+          "lyricLineRecall": 0.52,
+          "lyricUnclearSections": [
+            "Pre-Chorus",
+            "Breakdown"
+          ],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 122.0,
+              "dipSec": 3.0,
+              "jumpDb": 10.3
+            },
+            {
+              "atSec": 156.0,
+              "dipSec": 4.8,
+              "jumpDb": 4.6
+            }
+          ],
+          "dropCount": 2,
+          "lowShare": 0.593,
+          "kickPunch": 0.72,
+          "onsetsPerSec": 4.08,
+          "crestDb": 12.9,
+          "lraDb": 7.8,
+          "vsVerified": {
+            "lufsDelta": 0.1,
+            "lowShareDelta": -0.046,
+            "kickPunchDelta": -0.04,
+            "onsetDelta": 0.69
+          },
+          "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+        },
+        {
+          "take": 2,
+          "verdict": "pass",
+          "reasons": [],
+          "durationSec": 224.7,
+          "measuredBpm": 136.0,
+          "bpmFactor": 1,
+          "targetBpm": 132,
+          "bpmErrPct": 3.0,
+          "lufs": -12.3,
+          "peakDbfs": -0.26,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 2.0,
+          "contentEndSec": 224.6,
+          "vocalCoverage": 0.554,
+          "vocalSpanSec": [
+            10.9,
+            224.1
+          ],
+          "vocalF0MedianHz": 869,
+          "lyricLineRecall": 0.8,
+          "lyricUnclearSections": [
+            "Breakdown"
+          ],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 89.0,
+              "dipSec": 20.8,
+              "jumpDb": 4.6
+            },
+            {
+              "atSec": 149.8,
+              "dipSec": 3.0,
+              "jumpDb": 12.1
+            },
+            {
+              "atSec": 191.8,
+              "dipSec": 3.0,
+              "jumpDb": 5.1
+            }
+          ],
+          "dropCount": 3,
+          "lowShare": 0.588,
+          "kickPunch": 0.8,
+          "onsetsPerSec": 4.23,
+          "crestDb": 14.1,
+          "lraDb": 9.1,
+          "vsVerified": {
+            "lufsDelta": -0.1,
+            "lowShareDelta": -0.051,
+            "kickPunchDelta": 0.04,
+            "onsetDelta": 0.84
+          },
+          "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+        }
+      ]
+    },
+    "cardLine": "Track 04 · Industrial metal / EBM crossover · 132 BPM · Gritty male vocal",
+    "genre": "EBM"
+  },
+  {
+    "id": "ia_05",
+    "title": "Soft Interrogation",
+    "collection": "industrial",
+    "album": "Bunker Club: Industrial Assault",
+    "track": 5,
+    "slug": "ia_05_soft_interrogation",
+    "leadVoice": "Male. Polite, whispered, almost kind verses; distorted snarl with gang voices in the chorus. A French whisper opens it.",
+    "model": "V6",
+    "style": "Dark electro funk-industrial, 120 BPM, slinky swung groove, heavy squelching distorted bass, hard kick, whispered verses, snarled distorted chorus, mysterious European, sudden cut-ins, dry loud abrasive mix",
+    "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+    "instrumental": false,
+    "vocalGender": "m",
+    "styleWeight": 0.65,
+    "weirdnessConstraint": 0.5,
+    "audioWeight": 0.65,
+    "variety": 0,
+    "duration": 225,
+    "customMode": true,
+    "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+    "lyrics": "[Intro: chair scrape, squelching bass, whispered in French]\n(Asseyez-vous.)\n\n[Verse 1: whispered, close, slinky groove]\nCoffee's warm, the lamp is low\nNobody's in a hurry, no\nTell me where you were in June\nTell me who you whistled to\n\n[Chorus: distorted, snarled, gang voices]\nJust a few questions\nSoft as a glove\nJust a few questions\nFor the ones that we love\nAnswer and you're free to go\n(Free to go where?)\nThat's for us to know\n\n[Verse 2: whispered, bass squelch]\nYour neighbour sends his best regards\nYour daughter draws such lovely cards\nWe kept a few, we hope that's fine\nWe keep a little of everyone's time\n\n[Build: snare roll, riser, tension]\nWhere were you, where were you\nWhere were you, where were you\n[tape stop]\n[silence]\n(whispered: ...Thank you.)\n\n[Drop: cut-in: distorted riff, full kick, gang voices]\nJust a few questions\nSoft as a glove\nJust a few questions\nFor the ones that we love\nAnswer and you're free to go\n(Free to go where?)\nThat's for us to know\n\n[Outro: lamp clicks off]\n(whispered in French: Merci.)",
+    "taskId": "587e5dae9e20c9e373b52b09df401a8b",
+    "sunoClipIds": [
+      "44d1a524-83cd-42c6-9be8-4b38958afd5c",
+      "a5a14ad4-297a-408f-99b6-1a141e6a0966"
+    ],
+    "created": "Dec 4, 2026 1:14 PM ET",
+    "createTimeMs": 1796408050478,
+    "takes": [
+      {
+        "take": 1,
+        "clipId": "44d1a524-83cd-42c6-9be8-4b38958afd5c",
+        "durationSec": 225.0,
+        "file": "industrial/ia_05_soft_interrogation_1.mp3"
+      },
+      {
+        "take": 2,
+        "clipId": "a5a14ad4-297a-408f-99b6-1a141e6a0966",
+        "durationSec": 224.4,
+        "file": "industrial/ia_05_soft_interrogation_2.mp3"
+      }
+    ],
+    "sourceFiles": [
+      "industrial/ia_05_soft_interrogation_req.json",
+      "industrial/ia_05_soft_interrogation_rec.json"
+    ],
+    "cover": "industrial/covers/ia_05_soft_interrogation.jpg",
+    "cleanCover": "industrial/covers/clean/ia_05_soft_interrogation.jpg",
+    "producerBrief": "Dark electro / funk-industrial, 120 BPM. Male. Polite, whispered, almost kind verses; distorted snarl with gang voices in the chorus. A French whisper opens it.",
+    "workbookAtAGlance": "Soft Interrogation\n\nAt a glance\n120 BPM\nVoice: Gritty male",
+    "year": 2026,
+    "qa": {
+      "title": "Soft Interrogation",
+      "id": "ia_05",
+      "pick": 1,
+      "takes": [
+        {
+          "take": 1,
+          "verdict": "pass",
+          "reasons": [],
+          "durationSec": 225.0,
+          "measuredBpm": 117.5,
+          "bpmFactor": 1,
+          "targetBpm": 120,
+          "bpmErrPct": 2.1,
+          "lufs": -12.3,
+          "peakDbfs": -0.95,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [
+            {
+              "atSec": 132.5,
+              "lenSec": 0.5
+            }
+          ],
+          "endFadeSec": 0.5,
+          "contentEndSec": 224.6,
+          "vocalCoverage": 0.408,
+          "vocalSpanSec": [
+            17.5,
+            224.4
+          ],
+          "vocalF0MedianHz": 420,
+          "lyricLineRecall": 0.654,
+          "lyricUnclearSections": [
+            "Build",
+            "silence",
+            "Outro"
+          ],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 90.5,
+              "dipSec": 3.0,
+              "jumpDb": 12.0
+            },
+            {
+              "atSec": 137.5,
+              "dipSec": 6.8,
+              "jumpDb": 6.8
+            },
+            {
+              "atSec": 154.5,
+              "dipSec": 3.0,
+              "jumpDb": 9.2
+            }
+          ],
+          "dropCount": 3,
+          "lowShare": 0.684,
+          "kickPunch": 0.71,
+          "onsetsPerSec": 3.5,
+          "crestDb": 12.3,
+          "lraDb": 9.5,
+          "vsVerified": {
+            "lufsDelta": -0.1,
+            "lowShareDelta": 0.045,
+            "kickPunchDelta": -0.05,
+            "onsetDelta": 0.11
+          },
+          "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+        },
+        {
+          "take": 2,
+          "verdict": "warn",
+          "reasons": [
+            "lyric check partial: 54% of lines recognised"
+          ],
+          "durationSec": 224.4,
+          "measuredBpm": 117.5,
+          "bpmFactor": 1,
+          "targetBpm": 120,
+          "bpmErrPct": 2.1,
+          "lufs": -12.6,
+          "peakDbfs": -0.19,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 1.2,
+          "contentEndSec": 224.3,
+          "vocalCoverage": 0.34,
+          "vocalSpanSec": [
+            0.3,
+            222.3
+          ],
+          "vocalF0MedianHz": 511,
+          "lyricLineRecall": 0.538,
+          "lyricUnclearSections": [
+            "Verse 1",
+            "Verse 2",
+            "Build",
+            "silence",
+            "Outro"
+          ],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 25.5,
+              "dipSec": 25.5,
+              "jumpDb": 5.0
+            },
+            {
+              "atSec": 49.5,
+              "dipSec": 15.5,
+              "jumpDb": 7.5
+            },
+            {
+              "atSec": 97.2,
+              "dipSec": 3.0,
+              "jumpDb": 5.3
+            },
+            {
+              "atSec": 113.5,
+              "dipSec": 3.2,
+              "jumpDb": 11.9
+            },
+            {
+              "atSec": 133.2,
+              "dipSec": 3.0,
+              "jumpDb": 12.7
+            },
+            {
+              "atSec": 149.8,
+              "dipSec": 3.0,
+              "jumpDb": 5.0
+            },
+            {
+              "atSec": 206.0,
+              "dipSec": 3.0,
+              "jumpDb": 14.3
+            }
+          ],
+          "dropCount": 7,
+          "lowShare": 0.708,
+          "kickPunch": 0.88,
+          "onsetsPerSec": 3.49,
+          "crestDb": 12.7,
+          "lraDb": 11.5,
+          "vsVerified": {
+            "lufsDelta": -0.4,
+            "lowShareDelta": 0.069,
+            "kickPunchDelta": 0.12,
+            "onsetDelta": 0.1
+          },
+          "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+        }
+      ]
+    },
+    "cardLine": "Track 05 · Dark electro / funk-industrial · 120 BPM · Gritty male vocal",
+    "genre": "Dark Electro"
+  },
+  {
+    "id": "ia_06",
+    "title": "Bunker Radio",
+    "collection": "industrial",
+    "album": "Bunker Club: Industrial Assault",
+    "track": 6,
+    "slug": "ia_06_bunker_radio",
+    "leadVoice": "Male, processed and half-spoken, snarled in the chorus. A German numbers-station voice counts in the intro and breakdown.",
+    "model": "V6",
+    "style": "EBM electro-industrial, 128 BPM, distorted kick, gritty sequenced bass, shortwave numbers-station voices, half-time switches, snarled processed male vocal, mysterious European, abrupt stops, anthemic drops",
+    "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+    "instrumental": false,
+    "vocalGender": "m",
+    "styleWeight": 0.65,
+    "weirdnessConstraint": 0.5,
+    "audioWeight": 0.65,
+    "variety": 0,
+    "duration": 225,
+    "customMode": true,
+    "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+    "lyrics": "[Intro: shortwave static, numbers-station voice in German]\n(Drei. Neun. Null. Sieben.)\n\n[Verse 1: half-spoken, processed male vocal]\nForty feet of concrete\nOne bulb and one chair\nA dial I turn by candle\nTo find you out there\nThey burned the towers\nThey jammed the air\nBut a wire in the dark\nStill knows you're there\n\n[Build: snare roll, riser, filter sweep]\nCan you hear me\nCan you hear me\nCan you hear me\n\n[sudden stop]\n(radio voice: ...Ja.)\n\n[Drop: distorted kick slams in, crowd chant, fists up]\nBUNKER RADIO!\nAre you receiving?\nBUNKER RADIO!\nSomebody's still believing\nTurn it up beneath the stone\nTill the street above us shakes\nBUNKER RADIO!\nStay awake!\n\n[Verse 2: half-time switch, then back]\nSeven means the bridges\nNine means the trains\nZero means tomorrow\nSay it back again\nThey hunt us by our signal\nSo we never sign our name\nEvery voice a stranger\nEvery stranger the same\n\n[Breakdown: half-time, numbers voice in German, bunker reverb]\n(Sieben. Neun. Null.)\n\n[Build: snare roll, riser]\nCan you hear me\nCan you hear me\n[cut-in: distorted riff]\n\n[Drop: full slam, crowd chant]\nBUNKER RADIO!\nAre you receiving?\nBUNKER RADIO!\nSomebody's still believing\nTurn it up beneath the stone\nTill the street above us shakes\nBUNKER RADIO!\nStay awake!\n\n[Outro: static, one voice]\n(radio voice in German: Empfangen.)",
+    "taskId": "44d4c137477a0bde33b2fab49bb92ede",
+    "sunoClipIds": [
+      "ffea73fe-5e79-4e38-a463-284165b8fb66",
+      "83992fd0-4414-4704-9165-01136c9a48ea"
+    ],
+    "created": "Dec 4, 2026 1:11 PM ET",
+    "createTimeMs": 1796407910964,
+    "takes": [
+      {
+        "take": 1,
+        "clipId": "ffea73fe-5e79-4e38-a463-284165b8fb66",
+        "durationSec": 225.0,
+        "file": "industrial/ia_06_bunker_radio_1.mp3"
+      },
+      {
+        "take": 2,
+        "clipId": "83992fd0-4414-4704-9165-01136c9a48ea",
+        "durationSec": 225.16,
+        "file": "industrial/ia_06_bunker_radio_2.mp3"
+      }
+    ],
+    "sourceFiles": [
+      "industrial/ia_06_bunker_radio_req.json",
+      "industrial/ia_06_bunker_radio_rec.json"
+    ],
+    "cover": "industrial/covers/ia_06_bunker_radio.jpg",
+    "cleanCover": "industrial/covers/clean/ia_06_bunker_radio.jpg",
+    "producerBrief": "Electro-industrial (EBM), 128 BPM. Male, processed and half-spoken, snarled in the chorus. A German numbers-station voice counts in the intro and breakdown.",
+    "workbookAtAGlance": "Bunker Radio\n\nAt a glance\n128 BPM\nVoice: Gritty male",
+    "year": 2026,
+    "qa": {
+      "title": "Bunker Radio",
+      "id": "ia_06",
+      "pick": 1,
+      "takes": [
+        {
+          "take": 1,
+          "verdict": "warn",
+          "reasons": [
+            "hard-stop ending (clean stop, not truncated)",
+            "lyric check partial: 55% of lines recognised"
+          ],
+          "durationSec": 225.0,
+          "measuredBpm": 129.2,
+          "bpmFactor": 1,
+          "targetBpm": 128,
+          "bpmErrPct": 0.9,
+          "lufs": -12.4,
+          "peakDbfs": -0.12,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 0.2,
+          "contentEndSec": 224.5,
+          "vocalCoverage": 0.465,
+          "vocalSpanSec": [
+            4.2,
+            207.6
+          ],
+          "vocalF0MedianHz": 234,
+          "lyricLineRecall": 0.545,
+          "lyricUnclearSections": [
+            "Intro",
+            "sudden stop",
+            "Verse 2",
+            "Breakdown",
+            "Outro"
+          ],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 98.5,
+              "dipSec": 17.8,
+              "jumpDb": 6.3
+            },
+            {
+              "atSec": 113.5,
+              "dipSec": 3.0,
+              "jumpDb": 5.4
+            },
+            {
+              "atSec": 163.8,
+              "dipSec": 5.8,
+              "jumpDb": 8.4
+            }
+          ],
+          "dropCount": 3,
+          "lowShare": 0.631,
+          "kickPunch": 0.82,
+          "onsetsPerSec": 3.45,
+          "crestDb": 13.1,
+          "lraDb": 8.4,
+          "vsVerified": {
+            "lufsDelta": -0.2,
+            "lowShareDelta": -0.008,
+            "kickPunchDelta": 0.06,
+            "onsetDelta": 0.06
+          },
+          "beatsVerifiedOn": "4/4 (loudness, low end, kick punch, onset density)"
+        },
+        {
+          "take": 2,
+          "verdict": "warn",
+          "reasons": [
+            "ending cut at the length limit (last hit clipped)",
+            "lyric check partial: 48% of lines recognised"
+          ],
+          "durationSec": 225.2,
+          "measuredBpm": 129.2,
+          "bpmFactor": 1,
+          "targetBpm": 128,
+          "bpmErrPct": 0.9,
+          "lufs": -12.4,
+          "peakDbfs": -0.51,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 0.5,
+          "contentEndSec": 224.9,
+          "vocalCoverage": 0.466,
+          "vocalSpanSec": [
+            11.3,
+            214.0
+          ],
+          "vocalF0MedianHz": 117,
+          "lyricLineRecall": 0.485,
+          "lyricUnclearSections": [
+            "Intro",
+            "sudden stop",
+            "Breakdown",
+            "Outro"
+          ],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 125.0,
+              "dipSec": 7.5,
+              "jumpDb": 4.9
+            },
+            {
+              "atSec": 169.0,
+              "dipSec": 3.0,
+              "jumpDb": 7.7
+            }
+          ],
+          "dropCount": 2,
+          "lowShare": 0.635,
+          "kickPunch": 0.72,
+          "onsetsPerSec": 4.84,
+          "crestDb": 12.9,
+          "lraDb": 7.5,
+          "vsVerified": {
+            "lufsDelta": -0.2,
+            "lowShareDelta": -0.004,
+            "kickPunchDelta": -0.04,
+            "onsetDelta": 1.45
+          },
+          "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+        }
+      ]
+    },
+    "cardLine": "Track 06 · Electro-industrial (EBM) · 128 BPM · Gritty male vocal",
+    "genre": "EBM"
+  },
+  {
+    "id": "ia_07",
+    "title": "Grit in the Gear",
+    "collection": "industrial",
+    "album": "Bunker Club: Industrial Assault",
+    "track": 7,
+    "slug": "ia_07_grit_in_the_gear",
+    "leadVoice": "Male. Whispered, sneering verses close to the mic; raw snarled chorus with a gang shouting the title.",
+    "model": "V6",
+    "style": "Industrial metal EBM stomp, 140 BPM swung stomp, down-tuned two-note distorted riff, fuzzed bass, distorted kick, gang shouts, whispered sneering verses, snarled chorus, dry abrasive loud mix, explosive drops",
+    "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+    "instrumental": false,
+    "vocalGender": "m",
+    "styleWeight": 0.65,
+    "weirdnessConstraint": 0.5,
+    "audioWeight": 0.65,
+    "variety": 0,
+    "duration": 225,
+    "customMode": true,
+    "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+    "lyrics": "[Intro: factory whistle, swung stomp, two-note distorted riff]\n\n[Verse 1: whispered, sneering]\nYou built a clock the size of a town\nEvery hand wound up, every hand wound down\nYou fed it Mondays, you fed it men\nHear that cough? Hear it again.\n\n[Build: snare roll, riser, stomp]\nSqueak, scrape, stall\nSqueak, scrape, stall\n\n[sudden stop]\n\n[Drop: full band, snarled, gang shouts, fists up]\nGRIT IN THE GEAR!\nWe're the grind you can hear\nEvery wheel you turn\nTurns a little less each year\nGRIT IN THE GEAR!\n\n[Verse 2: whispered, fuzzed bass under]\nSand in the bearings, a hair in the line\nA wrench left resting where the cogs align\nNobody did it, nobody tried\nNobody's everybody, standing side by side\n\n[Breakdown: stomp only, chanted]\nSqueak, scrape, stall\nSqueak, scrape, stall\n(radio voice in German: Band drei steht still.)\n\n[Build: snare roll, riser]\n[cut-in: distorted riff]\n\n[Drop: loudest, snarled, gang shouts]\nGRIT IN THE GEAR!\nWe're the grind you can hear\nEvery wheel you turn\nTurns a little less each year\nGRIT IN THE GEAR!\n\n[Outro: machine grinds to a halt, one whispered word]\n(whispered: Stopped.)",
+    "taskId": "aa25411df579db8dc791237f360a1513",
+    "sunoClipIds": [
+      "a817469b-15d9-44db-a45e-a9da0f296a24",
+      "80f61884-0df0-4653-a343-b4d9659a5ab2"
+    ],
+    "created": "Dec 4, 2026 1:11 PM ET",
+    "createTimeMs": 1796407914741,
+    "takes": [
+      {
+        "take": 1,
+        "clipId": "a817469b-15d9-44db-a45e-a9da0f296a24",
+        "durationSec": 224.8,
+        "file": "industrial/ia_07_grit_in_the_gear_1.mp3"
+      },
+      {
+        "take": 2,
+        "clipId": "80f61884-0df0-4653-a343-b4d9659a5ab2",
+        "durationSec": 224.4,
+        "file": "industrial/ia_07_grit_in_the_gear_2.mp3"
+      }
+    ],
+    "sourceFiles": [
+      "industrial/ia_07_grit_in_the_gear_req.json",
+      "industrial/ia_07_grit_in_the_gear_rec.json"
+    ],
+    "cover": "industrial/covers/ia_07_grit_in_the_gear.jpg",
+    "cleanCover": "industrial/covers/clean/ia_07_grit_in_the_gear.jpg",
+    "producerBrief": "Industrial metal stomp, 140 BPM. Male. Whispered, sneering verses close to the mic; raw snarled chorus with a gang shouting the title.",
+    "workbookAtAGlance": "Grit in the Gear\n\nAt a glance\n140 BPM\nVoice: Gritty male",
+    "year": 2026,
+    "qa": {
+      "title": "Grit in the Gear",
+      "id": "ia_07",
+      "pick": 2,
+      "takes": [
+        {
+          "take": 1,
+          "verdict": "warn",
+          "reasons": [
+            "lyric check partial: 44% of lines recognised"
+          ],
+          "durationSec": 224.8,
+          "measuredBpm": 143.6,
+          "bpmFactor": 1,
+          "targetBpm": 140,
+          "bpmErrPct": 2.5,
+          "lufs": -12.4,
+          "peakDbfs": -0.78,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 0.3,
+          "contentEndSec": 223.9,
+          "vocalCoverage": 0.59,
+          "vocalSpanSec": [
+            7.2,
+            216.6
+          ],
+          "vocalF0MedianHz": 706,
+          "lyricLineRecall": 0.435,
+          "lyricUnclearSections": [
+            "Drop"
+          ],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 68.2,
+              "dipSec": 68.2,
+              "jumpDb": 6.1
+            },
+            {
+              "atSec": 214.8,
+              "dipSec": 3.0,
+              "jumpDb": 8.6
+            }
+          ],
+          "dropCount": 2,
+          "lowShare": 0.605,
+          "kickPunch": 0.66,
+          "onsetsPerSec": 2.93,
+          "crestDb": 13.1,
+          "lraDb": 8.2,
+          "vsVerified": {
+            "lufsDelta": -0.2,
+            "lowShareDelta": -0.034,
+            "kickPunchDelta": -0.1,
+            "onsetDelta": -0.46
+          },
+          "beatsVerifiedOn": "1/4 (loudness, low end, kick punch, onset density)"
+        },
+        {
+          "take": 2,
+          "verdict": "pass",
+          "reasons": [],
+          "durationSec": 224.4,
+          "measuredBpm": 143.6,
+          "bpmFactor": 1,
+          "targetBpm": 140,
+          "bpmErrPct": 2.5,
+          "lufs": -12.3,
+          "peakDbfs": -0.41,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 1.7,
+          "contentEndSec": 223.7,
+          "vocalCoverage": 0.61,
+          "vocalSpanSec": [
+            13.8,
+            222.5
+          ],
+          "vocalF0MedianHz": 765,
+          "lyricLineRecall": 0.783,
+          "lyricUnclearSections": [
+            "Build",
+            "Breakdown"
+          ],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 96.0,
+              "dipSec": 7.5,
+              "jumpDb": 5.1
+            },
+            {
+              "atSec": 136.8,
+              "dipSec": 13.0,
+              "jumpDb": 5.1
+            }
+          ],
+          "dropCount": 2,
+          "lowShare": 0.65,
+          "kickPunch": 0.79,
+          "onsetsPerSec": 2.81,
+          "crestDb": 13.5,
+          "lraDb": 10.2,
+          "vsVerified": {
+            "lufsDelta": -0.1,
+            "lowShareDelta": 0.011,
+            "kickPunchDelta": 0.03,
+            "onsetDelta": -0.58
+          },
+          "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+        }
+      ]
+    },
+    "cardLine": "Track 07 · Industrial metal stomp · 140 BPM · Gritty male vocal",
+    "genre": "EBM"
+  },
+  {
+    "id": "ia_08",
+    "title": "Static Mass",
+    "collection": "industrial",
+    "album": "Bunker Club: Industrial Assault",
+    "track": 8,
+    "slug": "ia_08_static_mass",
+    "leadVoice": "Instrumental. Distant, reverbed sampled choir and radio voices only.",
+    "model": "V6",
+    "style": "Industrial techno rhythmic noise instrumental, 135 BPM, overdriven kick, metallic percussion, noise bursts, distorted guitar chugs, cathedral choir samples, mysterious European, abrupt stops, explosive drops, final fade",
+    "negativeTags": "vocals, singing, synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow",
+    "instrumental": true,
+    "vocalGender": "m",
+    "styleWeight": 0.65,
+    "weirdnessConstraint": 0.5,
+    "audioWeight": 0.65,
+    "variety": 0,
+    "customMode": true,
+    "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+    "lyrics": "[Intro: cathedral reverb choir sample, noise bursts]\n[cut-in: overdriven kick]\n[Build: snare roll, riser, noise sweep]\n[sudden stop]\n[Drop: distorted kick, metallic percussion, guitar chugs]\n[Breakdown: half-time, choir sample, glitch stutters]\n[Build: snare roll, riser]\n[tape stop]\n[Drop: full slam, noise bursts]\n[Outro: choir decays into static]",
+    "taskId": "b2b68a263b9c6857ceb78245c6577250",
+    "sunoClipIds": [
+      "1564ae2e-3413-4b66-acdd-e2fc0807bb29",
+      "9833c834-f086-45ba-852d-dd9df1848011"
+    ],
+    "created": "Dec 4, 2026 1:42 PM ET",
+    "createTimeMs": 1796409740038,
+    "takes": [
+      {
+        "take": 1,
+        "clipId": "1564ae2e-3413-4b66-acdd-e2fc0807bb29",
+        "durationSec": 203.96,
+        "file": "industrial/ia_08_static_mass_1.mp3"
+      },
+      {
+        "take": 2,
+        "clipId": "9833c834-f086-45ba-852d-dd9df1848011",
+        "durationSec": 208.0,
+        "file": "industrial/ia_08_static_mass_2.mp3"
+      }
+    ],
+    "sourceFiles": [
+      "industrial/ia_08_static_mass_req.json",
+      "industrial/ia_08_static_mass_rec.json"
+    ],
+    "cover": "industrial/covers/ia_08_static_mass.jpg",
+    "cleanCover": "industrial/covers/clean/ia_08_static_mass.jpg",
+    "producerBrief": "Rhythmic noise / industrial techno (instrumental), 135 BPM. Instrumental. Distant, reverbed sampled choir and radio voices only.",
+    "workbookAtAGlance": "Static Mass\n\nAt a glance\n135 BPM\nVoice: Instrumental",
+    "year": 2026,
+    "qa": {
+      "title": "Static Mass",
+      "id": "ia_08",
+      "pick": 2,
+      "takes": [
+        {
+          "take": 1,
+          "verdict": "warn",
+          "reasons": [
+            "no clear dip-then-slam drop found in the energy curve"
+          ],
+          "durationSec": 204.0,
+          "measuredBpm": 136.0,
+          "bpmFactor": 1,
+          "targetBpm": 135,
+          "bpmErrPct": 0.7,
+          "lufs": -11.3,
+          "peakDbfs": -1.36,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 0.7,
+          "contentEndSec": 203.0,
+          "vocalCoverage": 0.15,
+          "vocalSpanSec": [
+            22.2,
+            197.8
+          ],
+          "vocalF0MedianHz": 787,
+          "lyricLineRecall": 0.0,
+          "lyricUnclearSections": [],
+          "requestedVoice": "m",
+          "drops": [],
+          "dropCount": 0,
+          "lowShare": 0.584,
+          "kickPunch": 0.68,
+          "onsetsPerSec": 3.31,
+          "crestDb": 11.8,
+          "lraDb": 9.6,
+          "vsVerified": {
+            "lufsDelta": 0.9,
+            "lowShareDelta": -0.055,
+            "kickPunchDelta": -0.08,
+            "onsetDelta": -0.08
+          },
+          "beatsVerifiedOn": "1/4 (loudness, low end, kick punch, onset density)"
+        },
+        {
+          "take": 2,
+          "verdict": "pass",
+          "reasons": [],
+          "durationSec": 208.0,
+          "measuredBpm": 136.0,
+          "bpmFactor": 1,
+          "targetBpm": 135,
+          "bpmErrPct": 0.7,
+          "lufs": -11.5,
+          "peakDbfs": -1.18,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 1.8,
+          "contentEndSec": 207.9,
+          "vocalCoverage": 0.273,
+          "vocalSpanSec": [
+            31.3,
+            218.2
+          ],
+          "vocalF0MedianHz": 662,
+          "lyricLineRecall": 0.0,
+          "lyricUnclearSections": [],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 21.5,
+              "dipSec": 20.2,
+              "jumpDb": 4.6
+            },
+            {
+              "atSec": 60.8,
+              "dipSec": 10.0,
+              "jumpDb": 4.5
+            },
+            {
+              "atSec": 98.2,
+              "dipSec": 15.8,
+              "jumpDb": 5.3
+            },
+            {
+              "atSec": 121.0,
+              "dipSec": 3.0,
+              "jumpDb": 6.2
+            },
+            {
+              "atSec": 142.5,
+              "dipSec": 5.2,
+              "jumpDb": 6.2
+            },
+            {
+              "atSec": 187.5,
+              "dipSec": 3.0,
+              "jumpDb": 8.0
+            }
+          ],
+          "dropCount": 6,
+          "lowShare": 0.651,
+          "kickPunch": 0.77,
+          "onsetsPerSec": 5.73,
+          "crestDb": 11.8,
+          "lraDb": 7.7,
+          "vsVerified": {
+            "lufsDelta": 0.7,
+            "lowShareDelta": 0.012,
+            "kickPunchDelta": 0.01,
+            "onsetDelta": 2.34
+          },
+          "beatsVerifiedOn": "4/4 (loudness, low end, kick punch, onset density)"
+        }
+      ]
+    },
+    "cardLine": "Track 08 · Rhythmic noise / industrial techno (instrumental) · 135 BPM · Instrumental",
+    "genre": "Industrial Techno"
+  },
+  {
+    "id": "ia_09",
+    "title": "Four Two Zero Nine",
+    "collection": "industrial",
+    "album": "Bunker Club: Industrial Assault",
+    "track": 9,
+    "slug": "ia_09_four_two_zero_nine",
+    "leadVoice": "Male, screamed through heavy distortion; tender whispered pre-chorus; crowd shouting the numbers. A French whisper in the breakdown.",
+    "model": "V6",
+    "style": "Aggrotech harsh electro, 136 BPM, hard distorted kick, saw bass, metallic percussion, screamed distorted male vocal, crowd chant, glitch stutters, tape stops, mysterious European, unexpected cut-ins, explosive drops",
+    "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+    "instrumental": false,
+    "vocalGender": "m",
+    "styleWeight": 0.65,
+    "weirdnessConstraint": 0.5,
+    "audioWeight": 0.65,
+    "variety": 0,
+    "duration": 225,
+    "customMode": true,
+    "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+    "lyrics": "[Intro: stamp machine, glitch stutter, distorted kick]\n\n[Verse 1: screamed, distorted]\nSorted me by height\nSorted me by weight\nPressed me in a folder\nLabelled me as freight\nInk across the knuckle\nBarcode on the vein\nThey read me like a ticket\nPunched me for the train\n\n[Pre-Chorus: whispered]\nMother called me something\nSoft, before the war\nI keep it in my mouth\nLike a key without a door\n\n[Build: snare roll, riser, crowd]\nFour! Two! Zero!\nFour! Two! Zero!\n\n[sudden stop]\n\n[Drop: crowd chant, fists up]\nFOUR! TWO! ZERO! NINE!\nThat was never mine!\nFOUR! TWO! ZERO! NINE!\nThat was never mine!\n\n[Verse 2: screamed, glitch stutters]\nLine up at the window\nAnswer to the bell\nEvery one a digit\nEvery digit a cell\nBut the man beside me whispers\nWhat his mother said\nAnd down the line it travels\nName by name, ahead\n\n[Breakdown: half-time, whispered in French]\n(Comment tu t'appelles?)\n(whispered: Tell them.)\n\n[Build: snare roll, riser, crowd shouting]\nFour! Two! Zero!\n[tape stop]\n\n[Drop: full slam, crowd chant]\nFOUR! TWO! ZERO! NINE!\nThat was never mine!\nFOUR! TWO! ZERO! NINE!\nThat was never mine!\n\n[Outro: one voice, clean and close]\n(whispered: That was never mine.)",
+    "taskId": "c2178e6f2994b33bf365613f8cebf583",
+    "sunoClipIds": [
+      "2ce0b1b7-f998-4951-96d6-72211a796ac9",
+      "525d964e-9e21-4445-9208-f511f45ab13b"
+    ],
+    "created": "Dec 4, 2026 1:12 PM ET",
+    "createTimeMs": 1796407920521,
+    "takes": [
+      {
+        "take": 1,
+        "clipId": "2ce0b1b7-f998-4951-96d6-72211a796ac9",
+        "durationSec": 224.0,
+        "file": "industrial/ia_09_four_two_zero_nine_1.mp3"
+      },
+      {
+        "take": 2,
+        "clipId": "525d964e-9e21-4445-9208-f511f45ab13b",
+        "durationSec": 224.16,
+        "file": "industrial/ia_09_four_two_zero_nine_2.mp3"
+      }
+    ],
+    "sourceFiles": [
+      "industrial/ia_09_four_two_zero_nine_req.json",
+      "industrial/ia_09_four_two_zero_nine_rec.json"
+    ],
+    "cover": "industrial/covers/ia_09_four_two_zero_nine.jpg",
+    "cleanCover": "industrial/covers/clean/ia_09_four_two_zero_nine.jpg",
+    "producerBrief": "Aggrotech / harsh electro, 136 BPM. Male, screamed through heavy distortion; tender whispered pre-chorus; crowd shouting the numbers. A French whisper in the breakdown.",
+    "workbookAtAGlance": "Four Two Zero Nine\n\nAt a glance\n136 BPM\nVoice: Gritty male",
+    "year": 2026,
+    "qa": {
+      "title": "Four Two Zero Nine",
+      "id": "ia_09",
+      "pick": 2,
+      "takes": [
+        {
+          "take": 1,
+          "verdict": "warn",
+          "reasons": [
+            "peak -0.01 dBFS (1 clipped sample, inaudible)",
+            "lyric check weak: 26% of lines recognised (shouted/distorted vocals)"
+          ],
+          "durationSec": 224.0,
+          "measuredBpm": 136.0,
+          "bpmFactor": 1,
+          "targetBpm": 136,
+          "bpmErrPct": 0.0,
+          "lufs": -12.3,
+          "peakDbfs": -0.01,
+          "clipSamples": 1,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 1.4,
+          "contentEndSec": 223.9,
+          "vocalCoverage": 0.479,
+          "vocalSpanSec": [
+            5.8,
+            222.7
+          ],
+          "vocalF0MedianHz": 313,
+          "lyricLineRecall": 0.265,
+          "lyricUnclearSections": [
+            "Verse 1",
+            "Build",
+            "Verse 2",
+            "Breakdown"
+          ],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 41.5,
+              "dipSec": 41.2,
+              "jumpDb": 9.2
+            },
+            {
+              "atSec": 99.8,
+              "dipSec": 15.5,
+              "jumpDb": 4.8
+            },
+            {
+              "atSec": 159.2,
+              "dipSec": 3.0,
+              "jumpDb": 7.7
+            }
+          ],
+          "dropCount": 3,
+          "lowShare": 0.632,
+          "kickPunch": 0.81,
+          "onsetsPerSec": 5.77,
+          "crestDb": 13.8,
+          "lraDb": 9.5,
+          "vsVerified": {
+            "lufsDelta": -0.1,
+            "lowShareDelta": -0.007,
+            "kickPunchDelta": 0.05,
+            "onsetDelta": 2.38
+          },
+          "beatsVerifiedOn": "4/4 (loudness, low end, kick punch, onset density)"
+        },
+        {
+          "take": 2,
+          "verdict": "pass",
+          "reasons": [],
+          "durationSec": 224.2,
+          "measuredBpm": 136.0,
+          "bpmFactor": 1,
+          "targetBpm": 136,
+          "bpmErrPct": 0.0,
+          "lufs": -12.2,
+          "peakDbfs": -0.46,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 1.3,
+          "contentEndSec": 223.8,
+          "vocalCoverage": 0.595,
+          "vocalSpanSec": [
+            2.8,
+            223.9
+          ],
+          "vocalF0MedianHz": 728,
+          "lyricLineRecall": 0.735,
+          "lyricUnclearSections": [
+            "Breakdown"
+          ],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 41.2,
+              "dipSec": 5.2,
+              "jumpDb": 5.6
+            },
+            {
+              "atSec": 56.2,
+              "dipSec": 3.0,
+              "jumpDb": 5.6
+            },
+            {
+              "atSec": 111.2,
+              "dipSec": 6.0,
+              "jumpDb": 6.1
+            },
+            {
+              "atSec": 173.2,
+              "dipSec": 4.8,
+              "jumpDb": 11.5
+            },
+            {
+              "atSec": 191.8,
+              "dipSec": 3.0,
+              "jumpDb": 5.3
+            }
+          ],
+          "dropCount": 5,
+          "lowShare": 0.615,
+          "kickPunch": 0.7,
+          "onsetsPerSec": 2.79,
+          "crestDb": 13.2,
+          "lraDb": 8.1,
+          "vsVerified": {
+            "lufsDelta": 0.0,
+            "lowShareDelta": -0.024,
+            "kickPunchDelta": -0.06,
+            "onsetDelta": -0.6
+          },
+          "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+        }
+      ]
+    },
+    "cardLine": "Track 09 · Aggrotech / harsh electro · 136 BPM · Gritty male vocal",
+    "genre": "Aggrotech"
+  },
+  {
+    "id": "ia_10",
+    "title": "Zero Hour",
+    "collection": "industrial",
+    "album": "Bunker Club: Industrial Assault",
+    "track": 10,
+    "slug": "ia_10_zero_hour",
+    "leadVoice": "Instrumental. A whispered German countdown sample before the main drop.",
+    "model": "V6",
+    "style": "EBM industrial techno instrumental, 126 BPM, distorted four-on-the-floor kick, gritty sequenced bass, metallic hits, guitar drop, whispered German countdown, mysterious European, abrupt stops, euphoric build-ups",
+    "negativeTags": "vocals, singing, synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow",
+    "instrumental": true,
+    "vocalGender": "m",
+    "styleWeight": 0.65,
+    "weirdnessConstraint": 0.5,
+    "audioWeight": 0.65,
+    "variety": 0,
+    "duration": 225,
+    "customMode": true,
+    "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+    "lyrics": "[Intro: ticking clock, bunker reverb, sequenced bass]\n[Build: snare roll, riser, whispered German countdown]\n[sudden stop]\n[Drop: distorted four-on-the-floor kick, guitar drop, metallic hits]\n[Breakdown: bass alone, radio voices]\n[Build: snare roll, riser, filter sweep]\n[tape stop]\n[Drop: full slam, euphoric peak]\n[Outro: clock stops]",
+    "taskId": "81e57f688a8d857e206473246325e6b6",
+    "sunoClipIds": [
+      "2708b3d2-f531-4a3f-881a-cc4a49391d24",
+      "fbcc9129-31b2-4dbd-9fb3-c2a6ae0c981f"
+    ],
+    "created": "Dec 4, 2026 1:12 PM ET",
+    "createTimeMs": 1796407925919,
+    "takes": [
+      {
+        "take": 1,
+        "clipId": "2708b3d2-f531-4a3f-881a-cc4a49391d24",
+        "durationSec": 224.44,
+        "file": "industrial/ia_10_zero_hour_1.mp3"
+      },
+      {
+        "take": 2,
+        "clipId": "fbcc9129-31b2-4dbd-9fb3-c2a6ae0c981f",
+        "durationSec": 224.76,
+        "file": "industrial/ia_10_zero_hour_2.mp3"
+      }
+    ],
+    "sourceFiles": [
+      "industrial/ia_10_zero_hour_req.json",
+      "industrial/ia_10_zero_hour_rec.json"
+    ],
+    "cover": "industrial/covers/ia_10_zero_hour.jpg",
+    "cleanCover": "industrial/covers/clean/ia_10_zero_hour.jpg",
+    "producerBrief": "EBM / industrial techno (instrumental), 126 BPM. Instrumental. A whispered German countdown sample before the main drop.",
+    "workbookAtAGlance": "Zero Hour\n\nAt a glance\n126 BPM\nVoice: Instrumental",
+    "year": 2026,
+    "qa": {
+      "title": "Zero Hour",
+      "id": "ia_10",
+      "pick": 2,
+      "takes": [
+        {
+          "take": 1,
+          "verdict": "warn",
+          "reasons": [
+            "no clear dip-then-slam drop found in the energy curve",
+            "softer than The Verified (-12.9 vs -12.2 LUFS)"
+          ],
+          "durationSec": 224.5,
+          "measuredBpm": 129.2,
+          "bpmFactor": 1,
+          "targetBpm": 126,
+          "bpmErrPct": 2.5,
+          "lufs": -12.9,
+          "peakDbfs": -1.81,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 1.2,
+          "contentEndSec": 223.5,
+          "vocalCoverage": 0.024,
+          "vocalSpanSec": [
+            59.2,
+            162.7
+          ],
+          "vocalF0MedianHz": 260,
+          "lyricLineRecall": 0.0,
+          "lyricUnclearSections": [],
+          "requestedVoice": "m",
+          "drops": [],
+          "dropCount": 0,
+          "lowShare": 0.502,
+          "kickPunch": 0.76,
+          "onsetsPerSec": 7.01,
+          "crestDb": 13.0,
+          "lraDb": 8.2,
+          "vsVerified": {
+            "lufsDelta": -0.7,
+            "lowShareDelta": -0.137,
+            "kickPunchDelta": 0.0,
+            "onsetDelta": 3.62
+          },
+          "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+        },
+        {
+          "take": 2,
+          "verdict": "pass",
+          "reasons": [],
+          "durationSec": 224.8,
+          "measuredBpm": 129.2,
+          "bpmFactor": 1,
+          "targetBpm": 126,
+          "bpmErrPct": 2.5,
+          "lufs": -11.3,
+          "peakDbfs": -0.23,
+          "clipSamples": 0,
+          "midGaps": [],
+          "intentionalStops": [],
+          "endFadeSec": 0.8,
+          "contentEndSec": 224.3,
+          "vocalCoverage": 0.013,
+          "vocalSpanSec": [
+            155.7,
+            168.1
+          ],
+          "vocalF0MedianHz": 0,
+          "lyricLineRecall": 0.0,
+          "lyricUnclearSections": [],
+          "requestedVoice": "m",
+          "drops": [
+            {
+              "atSec": 110.5,
+              "dipSec": 6.0,
+              "jumpDb": 5.2
+            }
+          ],
+          "dropCount": 1,
+          "lowShare": 0.628,
+          "kickPunch": 0.79,
+          "onsetsPerSec": 6.96,
+          "crestDb": 12.6,
+          "lraDb": 7.7,
+          "vsVerified": {
+            "lufsDelta": 0.9,
+            "lowShareDelta": -0.011,
+            "kickPunchDelta": 0.03,
+            "onsetDelta": 3.57
+          },
+          "beatsVerifiedOn": "4/4 (loudness, low end, kick punch, onset density)"
+        }
+      ]
+    },
+    "cardLine": "Track 10 · EBM / industrial techno (instrumental) · 126 BPM · Instrumental",
+    "genre": "EBM"
   }
 ]

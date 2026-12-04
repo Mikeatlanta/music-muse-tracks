@@ -1,0 +1,16 @@
+{
+ "model": "V6",
+ "customMode": true,
+ "instrumental": true,
+ "title": "Turbinenhalle",
+ "style": "Industrial techno instrumental, 130 BPM, distorted pounding kick, clanging metal percussion, gritty sequenced bass, German radio samples, mysterious European, abrupt stops, euphoric build-ups, explosive drops",
+ "negativeTags": "vocals, singing, synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow",
+ "vocalGender": "m",
+ "styleWeight": 0.65,
+ "weirdnessConstraint": 0.5,
+ "audioWeight": 0.65,
+ "variety": 0,
+ "duration": 225,
+ "callBackUrl": "https://example.com/cb",
+ "prompt": "[Intro: factory hall ambience, bunker reverb, German radio sample]\n[cut-in: distorted kick and sequenced bass]\n[Build: snare roll, riser, filter sweep]\n[sudden stop]\n[Drop: pounding distorted kick, clanging metal percussion]\n[Breakdown: half-time, radio voice, metallic echoes]\n[Build: snare roll, riser]\n[tape stop]\n[Drop: full slam]\n[Outro: hall doors slam, silence]"
+}

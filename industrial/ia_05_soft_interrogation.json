@@ -1,0 +1,210 @@
+{
+  "id": "ia_05",
+  "title": "Soft Interrogation",
+  "collection": "industrial",
+  "album": "Bunker Club: Industrial Assault",
+  "track": 5,
+  "slug": "ia_05_soft_interrogation",
+  "leadVoice": "Male. Polite, whispered, almost kind verses; distorted snarl with gang voices in the chorus. A French whisper opens it.",
+  "model": "V6",
+  "style": "Dark electro funk-industrial, 120 BPM, slinky swung groove, heavy squelching distorted bass, hard kick, whispered verses, snarled distorted chorus, mysterious European, sudden cut-ins, dry loud abrasive mix",
+  "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+  "instrumental": false,
+  "vocalGender": "m",
+  "styleWeight": 0.65,
+  "weirdnessConstraint": 0.5,
+  "audioWeight": 0.65,
+  "variety": 0,
+  "duration": 225,
+  "customMode": true,
+  "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+  "lyrics": "[Intro: chair scrape, squelching bass, whispered in French]\n(Asseyez-vous.)\n\n[Verse 1: whispered, close, slinky groove]\nCoffee's warm, the lamp is low\nNobody's in a hurry, no\nTell me where you were in June\nTell me who you whistled to\n\n[Chorus: distorted, snarled, gang voices]\nJust a few questions\nSoft as a glove\nJust a few questions\nFor the ones that we love\nAnswer and you're free to go\n(Free to go where?)\nThat's for us to know\n\n[Verse 2: whispered, bass squelch]\nYour neighbour sends his best regards\nYour daughter draws such lovely cards\nWe kept a few, we hope that's fine\nWe keep a little of everyone's time\n\n[Build: snare roll, riser, tension]\nWhere were you, where were you\nWhere were you, where were you\n[tape stop]\n[silence]\n(whispered: ...Thank you.)\n\n[Drop: cut-in: distorted riff, full kick, gang voices]\nJust a few questions\nSoft as a glove\nJust a few questions\nFor the ones that we love\nAnswer and you're free to go\n(Free to go where?)\nThat's for us to know\n\n[Outro: lamp clicks off]\n(whispered in French: Merci.)",
+  "taskId": "587e5dae9e20c9e373b52b09df401a8b",
+  "sunoClipIds": [
+    "44d1a524-83cd-42c6-9be8-4b38958afd5c",
+    "a5a14ad4-297a-408f-99b6-1a141e6a0966"
+  ],
+  "created": "Dec 4, 2026 1:14 PM ET",
+  "createTimeMs": 1796408050478,
+  "takes": [
+    {
+      "take": 1,
+      "clipId": "44d1a524-83cd-42c6-9be8-4b38958afd5c",
+      "durationSec": 225.0,
+      "file": "industrial/ia_05_soft_interrogation_1.mp3"
+    },
+    {
+      "take": 2,
+      "clipId": "a5a14ad4-297a-408f-99b6-1a141e6a0966",
+      "durationSec": 224.4,
+      "file": "industrial/ia_05_soft_interrogation_2.mp3"
+    }
+  ],
+  "sourceFiles": [
+    "industrial/ia_05_soft_interrogation_req.json",
+    "industrial/ia_05_soft_interrogation_rec.json"
+  ],
+  "cover": "industrial/covers/ia_05_soft_interrogation.jpg",
+  "cleanCover": "industrial/covers/clean/ia_05_soft_interrogation.jpg",
+  "producerBrief": "Dark electro / funk-industrial, 120 BPM. Male. Polite, whispered, almost kind verses; distorted snarl with gang voices in the chorus. A French whisper opens it.",
+  "workbookAtAGlance": "Soft Interrogation\n\nAt a glance\n120 BPM\nVoice: Gritty male",
+  "year": 2026,
+  "qa": {
+    "title": "Soft Interrogation",
+    "id": "ia_05",
+    "pick": 1,
+    "takes": [
+      {
+        "take": 1,
+        "verdict": "pass",
+        "reasons": [],
+        "durationSec": 225.0,
+        "measuredBpm": 117.5,
+        "bpmFactor": 1,
+        "targetBpm": 120,
+        "bpmErrPct": 2.1,
+        "lufs": -12.3,
+        "peakDbfs": -0.95,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [
+          {
+            "atSec": 132.5,
+            "lenSec": 0.5
+          }
+        ],
+        "endFadeSec": 0.5,
+        "contentEndSec": 224.6,
+        "vocalCoverage": 0.408,
+        "vocalSpanSec": [
+          17.5,
+          224.4
+        ],
+        "vocalF0MedianHz": 420,
+        "lyricLineRecall": 0.654,
+        "lyricUnclearSections": [
+          "Build",
+          "silence",
+          "Outro"
+        ],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 90.5,
+            "dipSec": 3.0,
+            "jumpDb": 12.0
+          },
+          {
+            "atSec": 137.5,
+            "dipSec": 6.8,
+            "jumpDb": 6.8
+          },
+          {
+            "atSec": 154.5,
+            "dipSec": 3.0,
+            "jumpDb": 9.2
+          }
+        ],
+        "dropCount": 3,
+        "lowShare": 0.684,
+        "kickPunch": 0.71,
+        "onsetsPerSec": 3.5,
+        "crestDb": 12.3,
+        "lraDb": 9.5,
+        "vsVerified": {
+          "lufsDelta": -0.1,
+          "lowShareDelta": 0.045,
+          "kickPunchDelta": -0.05,
+          "onsetDelta": 0.11
+        },
+        "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+      },
+      {
+        "take": 2,
+        "verdict": "warn",
+        "reasons": [
+          "lyric check partial: 54% of lines recognised"
+        ],
+        "durationSec": 224.4,
+        "measuredBpm": 117.5,
+        "bpmFactor": 1,
+        "targetBpm": 120,
+        "bpmErrPct": 2.1,
+        "lufs": -12.6,
+        "peakDbfs": -0.19,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 1.2,
+        "contentEndSec": 224.3,
+        "vocalCoverage": 0.34,
+        "vocalSpanSec": [
+          0.3,
+          222.3
+        ],
+        "vocalF0MedianHz": 511,
+        "lyricLineRecall": 0.538,
+        "lyricUnclearSections": [
+          "Verse 1",
+          "Verse 2",
+          "Build",
+          "silence",
+          "Outro"
+        ],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 25.5,
+            "dipSec": 25.5,
+            "jumpDb": 5.0
+          },
+          {
+            "atSec": 49.5,
+            "dipSec": 15.5,
+            "jumpDb": 7.5
+          },
+          {
+            "atSec": 97.2,
+            "dipSec": 3.0,
+            "jumpDb": 5.3
+          },
+          {
+            "atSec": 113.5,
+            "dipSec": 3.2,
+            "jumpDb": 11.9
+          },
+          {
+            "atSec": 133.2,
+            "dipSec": 3.0,
+            "jumpDb": 12.7
+          },
+          {
+            "atSec": 149.8,
+            "dipSec": 3.0,
+            "jumpDb": 5.0
+          },
+          {
+            "atSec": 206.0,
+            "dipSec": 3.0,
+            "jumpDb": 14.3
+          }
+        ],
+        "dropCount": 7,
+        "lowShare": 0.708,
+        "kickPunch": 0.88,
+        "onsetsPerSec": 3.49,
+        "crestDb": 12.7,
+        "lraDb": 11.5,
+        "vsVerified": {
+          "lufsDelta": -0.4,
+          "lowShareDelta": 0.069,
+          "kickPunchDelta": 0.12,
+          "onsetDelta": 0.1
+        },
+        "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+      }
+    ]
+  },
+  "cardLine": "Track 05 · Dark electro / funk-industrial · 120 BPM · Gritty male vocal",
+  "genre": "Dark Electro"
+}

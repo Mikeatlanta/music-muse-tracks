@@ -1,0 +1,16 @@
+{
+ "model": "V6",
+ "customMode": true,
+ "instrumental": false,
+ "title": "Four Two Zero Nine",
+ "prompt": "[Intro: stamp machine, glitch stutter, distorted kick]\n\n[Verse 1: screamed, distorted]\nSorted me by height\nSorted me by weight\nPressed me in a folder\nLabelled me as freight\nInk across the knuckle\nBarcode on the vein\nThey read me like a ticket\nPunched me for the train\n\n[Pre-Chorus: whispered]\nMother called me something\nSoft, before the war\nI keep it in my mouth\nLike a key without a door\n\n[Build: snare roll, riser, crowd]\nFour! Two! Zero!\nFour! Two! Zero!\n\n[sudden stop]\n\n[Drop: crowd chant, fists up]\nFOUR! TWO! ZERO! NINE!\nThat was never mine!\nFOUR! TWO! ZERO! NINE!\nThat was never mine!\n\n[Verse 2: screamed, glitch stutters]\nLine up at the window\nAnswer to the bell\nEvery one a digit\nEvery digit a cell\nBut the man beside me whispers\nWhat his mother said\nAnd down the line it travels\nName by name, ahead\n\n[Breakdown: half-time, whispered in French]\n(Comment tu t'appelles?)\n(whispered: Tell them.)\n\n[Build: snare roll, riser, crowd shouting]\nFour! Two! Zero!\n[tape stop]\n\n[Drop: full slam, crowd chant]\nFOUR! TWO! ZERO! NINE!\nThat was never mine!\nFOUR! TWO! ZERO! NINE!\nThat was never mine!\n\n[Outro: one voice, clean and close]\n(whispered: That was never mine.)",
+ "style": "Aggrotech harsh electro, 136 BPM, hard distorted kick, saw bass, metallic percussion, screamed distorted male vocal, crowd chant, glitch stutters, tape stops, mysterious European, unexpected cut-ins, explosive drops",
+ "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+ "vocalGender": "m",
+ "styleWeight": 0.65,
+ "weirdnessConstraint": 0.5,
+ "audioWeight": 0.65,
+ "variety": 0,
+ "duration": 225,
+ "callBackUrl": "https://example.com/cb"
+}

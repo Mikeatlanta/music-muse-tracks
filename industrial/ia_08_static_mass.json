@@ -1,0 +1,173 @@
+{
+  "id": "ia_08",
+  "title": "Static Mass",
+  "collection": "industrial",
+  "album": "Bunker Club: Industrial Assault",
+  "track": 8,
+  "slug": "ia_08_static_mass",
+  "leadVoice": "Instrumental. Distant, reverbed sampled choir and radio voices only.",
+  "model": "V6",
+  "style": "Industrial techno rhythmic noise instrumental, 135 BPM, overdriven kick, metallic percussion, noise bursts, distorted guitar chugs, cathedral choir samples, mysterious European, abrupt stops, explosive drops, final fade",
+  "negativeTags": "vocals, singing, synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow",
+  "instrumental": true,
+  "vocalGender": "m",
+  "styleWeight": 0.65,
+  "weirdnessConstraint": 0.5,
+  "audioWeight": 0.65,
+  "variety": 0,
+  "customMode": true,
+  "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+  "lyrics": "[Intro: cathedral reverb choir sample, noise bursts]\n[cut-in: overdriven kick]\n[Build: snare roll, riser, noise sweep]\n[sudden stop]\n[Drop: distorted kick, metallic percussion, guitar chugs]\n[Breakdown: half-time, choir sample, glitch stutters]\n[Build: snare roll, riser]\n[tape stop]\n[Drop: full slam, noise bursts]\n[Outro: choir decays into static]",
+  "taskId": "b2b68a263b9c6857ceb78245c6577250",
+  "sunoClipIds": [
+    "1564ae2e-3413-4b66-acdd-e2fc0807bb29",
+    "9833c834-f086-45ba-852d-dd9df1848011"
+  ],
+  "created": "Dec 4, 2026 1:42 PM ET",
+  "createTimeMs": 1796409740038,
+  "takes": [
+    {
+      "take": 1,
+      "clipId": "1564ae2e-3413-4b66-acdd-e2fc0807bb29",
+      "durationSec": 203.96,
+      "file": "industrial/ia_08_static_mass_1.mp3"
+    },
+    {
+      "take": 2,
+      "clipId": "9833c834-f086-45ba-852d-dd9df1848011",
+      "durationSec": 208.0,
+      "file": "industrial/ia_08_static_mass_2.mp3"
+    }
+  ],
+  "sourceFiles": [
+    "industrial/ia_08_static_mass_req.json",
+    "industrial/ia_08_static_mass_rec.json"
+  ],
+  "cover": "industrial/covers/ia_08_static_mass.jpg",
+  "cleanCover": "industrial/covers/clean/ia_08_static_mass.jpg",
+  "producerBrief": "Rhythmic noise / industrial techno (instrumental), 135 BPM. Instrumental. Distant, reverbed sampled choir and radio voices only.",
+  "workbookAtAGlance": "Static Mass\n\nAt a glance\n135 BPM\nVoice: Instrumental",
+  "year": 2026,
+  "qa": {
+    "title": "Static Mass",
+    "id": "ia_08",
+    "pick": 2,
+    "takes": [
+      {
+        "take": 1,
+        "verdict": "warn",
+        "reasons": [
+          "no clear dip-then-slam drop found in the energy curve"
+        ],
+        "durationSec": 204.0,
+        "measuredBpm": 136.0,
+        "bpmFactor": 1,
+        "targetBpm": 135,
+        "bpmErrPct": 0.7,
+        "lufs": -11.3,
+        "peakDbfs": -1.36,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 0.7,
+        "contentEndSec": 203.0,
+        "vocalCoverage": 0.15,
+        "vocalSpanSec": [
+          22.2,
+          197.8
+        ],
+        "vocalF0MedianHz": 787,
+        "lyricLineRecall": 0.0,
+        "lyricUnclearSections": [],
+        "requestedVoice": "m",
+        "drops": [],
+        "dropCount": 0,
+        "lowShare": 0.584,
+        "kickPunch": 0.68,
+        "onsetsPerSec": 3.31,
+        "crestDb": 11.8,
+        "lraDb": 9.6,
+        "vsVerified": {
+          "lufsDelta": 0.9,
+          "lowShareDelta": -0.055,
+          "kickPunchDelta": -0.08,
+          "onsetDelta": -0.08
+        },
+        "beatsVerifiedOn": "1/4 (loudness, low end, kick punch, onset density)"
+      },
+      {
+        "take": 2,
+        "verdict": "pass",
+        "reasons": [],
+        "durationSec": 208.0,
+        "measuredBpm": 136.0,
+        "bpmFactor": 1,
+        "targetBpm": 135,
+        "bpmErrPct": 0.7,
+        "lufs": -11.5,
+        "peakDbfs": -1.18,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 1.8,
+        "contentEndSec": 207.9,
+        "vocalCoverage": 0.273,
+        "vocalSpanSec": [
+          31.3,
+          218.2
+        ],
+        "vocalF0MedianHz": 662,
+        "lyricLineRecall": 0.0,
+        "lyricUnclearSections": [],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 21.5,
+            "dipSec": 20.2,
+            "jumpDb": 4.6
+          },
+          {
+            "atSec": 60.8,
+            "dipSec": 10.0,
+            "jumpDb": 4.5
+          },
+          {
+            "atSec": 98.2,
+            "dipSec": 15.8,
+            "jumpDb": 5.3
+          },
+          {
+            "atSec": 121.0,
+            "dipSec": 3.0,
+            "jumpDb": 6.2
+          },
+          {
+            "atSec": 142.5,
+            "dipSec": 5.2,
+            "jumpDb": 6.2
+          },
+          {
+            "atSec": 187.5,
+            "dipSec": 3.0,
+            "jumpDb": 8.0
+          }
+        ],
+        "dropCount": 6,
+        "lowShare": 0.651,
+        "kickPunch": 0.77,
+        "onsetsPerSec": 5.73,
+        "crestDb": 11.8,
+        "lraDb": 7.7,
+        "vsVerified": {
+          "lufsDelta": 0.7,
+          "lowShareDelta": 0.012,
+          "kickPunchDelta": 0.01,
+          "onsetDelta": 2.34
+        },
+        "beatsVerifiedOn": "4/4 (loudness, low end, kick punch, onset density)"
+      }
+    ]
+  },
+  "cardLine": "Track 08 · Rhythmic noise / industrial techno (instrumental) · 135 BPM · Instrumental",
+  "genre": "Industrial Techno"
+}

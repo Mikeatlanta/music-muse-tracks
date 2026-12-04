@@ -1,0 +1,185 @@
+{
+  "id": "ia_06",
+  "title": "Bunker Radio",
+  "collection": "industrial",
+  "album": "Bunker Club: Industrial Assault",
+  "track": 6,
+  "slug": "ia_06_bunker_radio",
+  "leadVoice": "Male, processed and half-spoken, snarled in the chorus. A German numbers-station voice counts in the intro and breakdown.",
+  "model": "V6",
+  "style": "EBM electro-industrial, 128 BPM, distorted kick, gritty sequenced bass, shortwave numbers-station voices, half-time switches, snarled processed male vocal, mysterious European, abrupt stops, anthemic drops",
+  "negativeTags": "synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow, female vocals, clean pop vocals, rap",
+  "instrumental": false,
+  "vocalGender": "m",
+  "styleWeight": 0.65,
+  "weirdnessConstraint": 0.5,
+  "audioWeight": 0.65,
+  "variety": 0,
+  "duration": 225,
+  "customMode": true,
+  "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+  "lyrics": "[Intro: shortwave static, numbers-station voice in German]\n(Drei. Neun. Null. Sieben.)\n\n[Verse 1: half-spoken, processed male vocal]\nForty feet of concrete\nOne bulb and one chair\nA dial I turn by candle\nTo find you out there\nThey burned the towers\nThey jammed the air\nBut a wire in the dark\nStill knows you're there\n\n[Build: snare roll, riser, filter sweep]\nCan you hear me\nCan you hear me\nCan you hear me\n\n[sudden stop]\n(radio voice: ...Ja.)\n\n[Drop: distorted kick slams in, crowd chant, fists up]\nBUNKER RADIO!\nAre you receiving?\nBUNKER RADIO!\nSomebody's still believing\nTurn it up beneath the stone\nTill the street above us shakes\nBUNKER RADIO!\nStay awake!\n\n[Verse 2: half-time switch, then back]\nSeven means the bridges\nNine means the trains\nZero means tomorrow\nSay it back again\nThey hunt us by our signal\nSo we never sign our name\nEvery voice a stranger\nEvery stranger the same\n\n[Breakdown: half-time, numbers voice in German, bunker reverb]\n(Sieben. Neun. Null.)\n\n[Build: snare roll, riser]\nCan you hear me\nCan you hear me\n[cut-in: distorted riff]\n\n[Drop: full slam, crowd chant]\nBUNKER RADIO!\nAre you receiving?\nBUNKER RADIO!\nSomebody's still believing\nTurn it up beneath the stone\nTill the street above us shakes\nBUNKER RADIO!\nStay awake!\n\n[Outro: static, one voice]\n(radio voice in German: Empfangen.)",
+  "taskId": "44d4c137477a0bde33b2fab49bb92ede",
+  "sunoClipIds": [
+    "ffea73fe-5e79-4e38-a463-284165b8fb66",
+    "83992fd0-4414-4704-9165-01136c9a48ea"
+  ],
+  "created": "Dec 4, 2026 1:11 PM ET",
+  "createTimeMs": 1796407910964,
+  "takes": [
+    {
+      "take": 1,
+      "clipId": "ffea73fe-5e79-4e38-a463-284165b8fb66",
+      "durationSec": 225.0,
+      "file": "industrial/ia_06_bunker_radio_1.mp3"
+    },
+    {
+      "take": 2,
+      "clipId": "83992fd0-4414-4704-9165-01136c9a48ea",
+      "durationSec": 225.16,
+      "file": "industrial/ia_06_bunker_radio_2.mp3"
+    }
+  ],
+  "sourceFiles": [
+    "industrial/ia_06_bunker_radio_req.json",
+    "industrial/ia_06_bunker_radio_rec.json"
+  ],
+  "cover": "industrial/covers/ia_06_bunker_radio.jpg",
+  "cleanCover": "industrial/covers/clean/ia_06_bunker_radio.jpg",
+  "producerBrief": "Electro-industrial (EBM), 128 BPM. Male, processed and half-spoken, snarled in the chorus. A German numbers-station voice counts in the intro and breakdown.",
+  "workbookAtAGlance": "Bunker Radio\n\nAt a glance\n128 BPM\nVoice: Gritty male",
+  "year": 2026,
+  "qa": {
+    "title": "Bunker Radio",
+    "id": "ia_06",
+    "pick": 1,
+    "takes": [
+      {
+        "take": 1,
+        "verdict": "warn",
+        "reasons": [
+          "hard-stop ending (clean stop, not truncated)",
+          "lyric check partial: 55% of lines recognised"
+        ],
+        "durationSec": 225.0,
+        "measuredBpm": 129.2,
+        "bpmFactor": 1,
+        "targetBpm": 128,
+        "bpmErrPct": 0.9,
+        "lufs": -12.4,
+        "peakDbfs": -0.12,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 0.2,
+        "contentEndSec": 224.5,
+        "vocalCoverage": 0.465,
+        "vocalSpanSec": [
+          4.2,
+          207.6
+        ],
+        "vocalF0MedianHz": 234,
+        "lyricLineRecall": 0.545,
+        "lyricUnclearSections": [
+          "Intro",
+          "sudden stop",
+          "Verse 2",
+          "Breakdown",
+          "Outro"
+        ],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 98.5,
+            "dipSec": 17.8,
+            "jumpDb": 6.3
+          },
+          {
+            "atSec": 113.5,
+            "dipSec": 3.0,
+            "jumpDb": 5.4
+          },
+          {
+            "atSec": 163.8,
+            "dipSec": 5.8,
+            "jumpDb": 8.4
+          }
+        ],
+        "dropCount": 3,
+        "lowShare": 0.631,
+        "kickPunch": 0.82,
+        "onsetsPerSec": 3.45,
+        "crestDb": 13.1,
+        "lraDb": 8.4,
+        "vsVerified": {
+          "lufsDelta": -0.2,
+          "lowShareDelta": -0.008,
+          "kickPunchDelta": 0.06,
+          "onsetDelta": 0.06
+        },
+        "beatsVerifiedOn": "4/4 (loudness, low end, kick punch, onset density)"
+      },
+      {
+        "take": 2,
+        "verdict": "warn",
+        "reasons": [
+          "ending cut at the length limit (last hit clipped)",
+          "lyric check partial: 48% of lines recognised"
+        ],
+        "durationSec": 225.2,
+        "measuredBpm": 129.2,
+        "bpmFactor": 1,
+        "targetBpm": 128,
+        "bpmErrPct": 0.9,
+        "lufs": -12.4,
+        "peakDbfs": -0.51,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 0.5,
+        "contentEndSec": 224.9,
+        "vocalCoverage": 0.466,
+        "vocalSpanSec": [
+          11.3,
+          214.0
+        ],
+        "vocalF0MedianHz": 117,
+        "lyricLineRecall": 0.485,
+        "lyricUnclearSections": [
+          "Intro",
+          "sudden stop",
+          "Breakdown",
+          "Outro"
+        ],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 125.0,
+            "dipSec": 7.5,
+            "jumpDb": 4.9
+          },
+          {
+            "atSec": 169.0,
+            "dipSec": 3.0,
+            "jumpDb": 7.7
+          }
+        ],
+        "dropCount": 2,
+        "lowShare": 0.635,
+        "kickPunch": 0.72,
+        "onsetsPerSec": 4.84,
+        "crestDb": 12.9,
+        "lraDb": 7.5,
+        "vsVerified": {
+          "lufsDelta": -0.2,
+          "lowShareDelta": -0.004,
+          "kickPunchDelta": -0.04,
+          "onsetDelta": 1.45
+        },
+        "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+      }
+    ]
+  },
+  "cardLine": "Track 06 · Electro-industrial (EBM) · 128 BPM · Gritty male vocal",
+  "genre": "EBM"
+}

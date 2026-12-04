@@ -1,0 +1,153 @@
+{
+  "id": "ia_03",
+  "title": "Turbinenhalle",
+  "collection": "industrial",
+  "album": "Bunker Club: Industrial Assault",
+  "track": 3,
+  "slug": "ia_03_turbinenhalle",
+  "leadVoice": "Instrumental. Only chopped, reverbed German radio and factory-announcement samples.",
+  "model": "V6",
+  "style": "Industrial techno instrumental, 130 BPM, distorted pounding kick, clanging metal percussion, gritty sequenced bass, German radio samples, mysterious European, abrupt stops, euphoric build-ups, explosive drops",
+  "negativeTags": "vocals, singing, synth lead, piano, keyboard melody, synth pads, trance, synthpop, bright synths, soft pads, ballad, acoustic, lo-fi, mellow",
+  "instrumental": true,
+  "vocalGender": "m",
+  "styleWeight": 0.65,
+  "weirdnessConstraint": 0.5,
+  "audioWeight": 0.65,
+  "variety": 0,
+  "duration": 225,
+  "customMode": true,
+  "lyricsSource": "Bunker Club original lyrics (Music Muse)",
+  "lyrics": "[Intro: factory hall ambience, bunker reverb, German radio sample]\n[cut-in: distorted kick and sequenced bass]\n[Build: snare roll, riser, filter sweep]\n[sudden stop]\n[Drop: pounding distorted kick, clanging metal percussion]\n[Breakdown: half-time, radio voice, metallic echoes]\n[Build: snare roll, riser]\n[tape stop]\n[Drop: full slam]\n[Outro: hall doors slam, silence]",
+  "taskId": "b45963e09dc064c2e1e0619afc69b4c3",
+  "sunoClipIds": [
+    "34b86c01-c3c5-4585-ac8d-e7553825dfbb",
+    "7933cf50-ab6c-4498-8f63-14bc12a87bd8"
+  ],
+  "created": "Dec 4, 2026 1:11 PM ET",
+  "createTimeMs": 1796407898608,
+  "takes": [
+    {
+      "take": 1,
+      "clipId": "34b86c01-c3c5-4585-ac8d-e7553825dfbb",
+      "durationSec": 223.96,
+      "file": "industrial/ia_03_turbinenhalle_1.mp3"
+    },
+    {
+      "take": 2,
+      "clipId": "7933cf50-ab6c-4498-8f63-14bc12a87bd8",
+      "durationSec": 224.76,
+      "file": "industrial/ia_03_turbinenhalle_2.mp3"
+    }
+  ],
+  "sourceFiles": [
+    "industrial/ia_03_turbinenhalle_req.json",
+    "industrial/ia_03_turbinenhalle_rec.json"
+  ],
+  "cover": "industrial/covers/ia_03_turbinenhalle.jpg",
+  "cleanCover": "industrial/covers/clean/ia_03_turbinenhalle.jpg",
+  "producerBrief": "Industrial techno (instrumental), 130 BPM. Instrumental. Only chopped, reverbed German radio and factory-announcement samples.",
+  "workbookAtAGlance": "Turbinenhalle\n\nAt a glance\n130 BPM\nVoice: Instrumental",
+  "year": 2026,
+  "qa": {
+    "title": "Turbinenhalle",
+    "id": "ia_03",
+    "pick": 2,
+    "takes": [
+      {
+        "take": 1,
+        "verdict": "pass",
+        "reasons": [],
+        "durationSec": 224.0,
+        "measuredBpm": 136.0,
+        "bpmFactor": 1,
+        "targetBpm": 130,
+        "bpmErrPct": 4.6,
+        "lufs": -11.9,
+        "peakDbfs": -1.72,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 2.1,
+        "contentEndSec": 222.6,
+        "vocalCoverage": 0.026,
+        "vocalSpanSec": [
+          7.7,
+          196.8
+        ],
+        "vocalF0MedianHz": 439,
+        "lyricLineRecall": 0.0,
+        "lyricUnclearSections": [],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 146.2,
+            "dipSec": 3.0,
+            "jumpDb": 4.9
+          }
+        ],
+        "dropCount": 1,
+        "lowShare": 0.526,
+        "kickPunch": 0.69,
+        "onsetsPerSec": 6.67,
+        "crestDb": 12.5,
+        "lraDb": 10.1,
+        "vsVerified": {
+          "lufsDelta": 0.3,
+          "lowShareDelta": -0.113,
+          "kickPunchDelta": -0.07,
+          "onsetDelta": 3.28
+        },
+        "beatsVerifiedOn": "2/4 (loudness, low end, kick punch, onset density)"
+      },
+      {
+        "take": 2,
+        "verdict": "pass",
+        "reasons": [],
+        "durationSec": 224.8,
+        "measuredBpm": 136.0,
+        "bpmFactor": 1,
+        "targetBpm": 130,
+        "bpmErrPct": 4.6,
+        "lufs": -11.6,
+        "peakDbfs": -0.75,
+        "clipSamples": 0,
+        "midGaps": [],
+        "intentionalStops": [],
+        "endFadeSec": 1.2,
+        "contentEndSec": 224.6,
+        "vocalCoverage": 0.047,
+        "vocalSpanSec": [
+          8.0,
+          176.7
+        ],
+        "vocalF0MedianHz": 697,
+        "lyricLineRecall": 0.0,
+        "lyricUnclearSections": [],
+        "requestedVoice": "m",
+        "drops": [
+          {
+            "atSec": 39.5,
+            "dipSec": 33.2,
+            "jumpDb": 5.3
+          }
+        ],
+        "dropCount": 1,
+        "lowShare": 0.573,
+        "kickPunch": 0.76,
+        "onsetsPerSec": 6.41,
+        "crestDb": 12.4,
+        "lraDb": 7.4,
+        "vsVerified": {
+          "lufsDelta": 0.6,
+          "lowShareDelta": -0.066,
+          "kickPunchDelta": 0.0,
+          "onsetDelta": 3.02
+        },
+        "beatsVerifiedOn": "3/4 (loudness, low end, kick punch, onset density)"
+      }
+    ]
+  },
+  "cardLine": "Track 03 · Industrial techno (instrumental) · 130 BPM · Instrumental",
+  "genre": "Industrial Techno"
+}
